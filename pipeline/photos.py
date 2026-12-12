@@ -195,6 +195,8 @@ def og_fallback(issue, n, log=print):
         url = m.group(1).replace("&amp;", "&")
         if "racingnews365" in url:
             url = url.split("?")[0]  # 쿼리 없이 받으면 원본 크기
+        elif "crash.net" in url:
+            url = url.split("?")[0] + "?width=3000"  # 16:9로 자르지 않은 큰 사진
         out.append({"kind": "web", "url": url, "fx": 0.5, "fy": 0.4, "zoom": 1,
                     "credit": s["source"] + " 기사 이미지", "about": "기사 대표 이미지", "link": s["url"]})
     return out
