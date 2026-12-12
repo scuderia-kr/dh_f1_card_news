@@ -24,9 +24,9 @@ GitHub에서 새 저장소를 만들고 이 폴더의 파일을 모두 올려요
 | 이름 | 값 |
 |---|---|
 | `ANTHROPIC_API_KEY` | Claude API 키 (console.anthropic.com → API Keys) |
-| `GMAIL_USER` | 메일을 보낼 Gmail 주소 |
-| `GMAIL_APP_PASSWORD` | Gmail 앱 비밀번호 16자리 (Google 계정 → 보안 → 2단계 인증을 켠 뒤 '앱 비밀번호') |
-| `MAIL_TO` | 받을 메일 주소 |
+| `GMAIL_USER` | (선택) 메일을 보낼 Gmail 주소 |
+| `GMAIL_APP_PASSWORD` | (선택) Gmail 앱 비밀번호 16자리 (Google 계정 → 보안 → 2단계 인증을 켠 뒤 '앱 비밀번호') |
+| `MAIL_TO` | (선택) 받을 메일 주소 |
 | `SITE_PASSWORD` | 웹 페이지 비밀번호 4자리 (숫자) |
 
 비밀값은 저장소가 Public이어도 다른 사람에게 보이지 않아요.
