@@ -1,0 +1,53 @@
+name: 매일 썸네일 만들기
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 매일 07:00 (한국 시간). UTC 기준이라 22시예요.
+  workflow_dispatch:        # GitHub에서 'Run workflow' 버튼으로 바로 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 지난 페이지 가져오기 (지난 날짜와 사진 분류 기록 유지)
+        run: |
+          git clone --depth 1 --branch gh-pages \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" site \
+            || mkdir -p site
+          rm -rf site/.git
+
+      - name: 소재 만들기와 메일 보내기
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SCUD_SITE: site
+        run: python -m pipeline.build
+
+      - name: 웹 페이지 올리기 (gh-pages 브랜치, 기록 없이 덮어쓰기)
+        run: |
+          cd site
+          git init -q -b gh-pages
+          git config user.name "scuderia-bot"
+          git config user.email "scuderia-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "$(date -u +%F) 썸네일"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
