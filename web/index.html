@@ -132,7 +132,12 @@ let top=null,dim=null,day='',data=null,maxLen=22;
 function parse(t){const out=[];let r=false,line=[];for(const ch of String(t)){if(ch==='*'){r=!r;continue}if(ch==='\n'){out.push(line);line=[];continue}line.push({c:ch,r})}out.push(line);return out}
 function measure(c,a){let w=0;for(const o of a)w+=c.measureText(o.c).width-2;return w}
 function wrap(c,lines){const out=[];for(const ln of lines){let cur=[],word=[];const flush=()=>{const t=cur.length?[...cur,{c:' ',r:false},...word]:word;if(cur.length&&measure(c,t)>MAXW){out.push(cur);cur=word}else cur=t;word=[]};for(const o of ln){if(o.c===' ')flush();else word.push(o)}flush();out.push(cur)}return out}
-function drawTitle(c,t){let size=80,lh=112,L;for(;;){c.font=`700 ${size}px GB`;L=wrap(c,parse(t));if(L.length<=3||size<=60)break;size-=6;lh=Math.round(size*1.4)}
+/* 줄바꿈이 없으면 띄어쓰기 자리에서만, 두 줄 길이가 비슷하게 나눔 (render.py balance와 같음) */
+function balance(c,t){const flat=String(t).replace(/\s+/g,' ').trim();c.font='700 80px GB';const w=s=>measure(c,[...s.replace(/\*/g,'')].map(ch=>({c:ch})));let best=null;
+  for(let i=0;i<flat.length;i++){if(flat[i]!==' ')continue;const a=flat.slice(0,i),b=flat.slice(i+1),wa=w(a),wb=w(b);if(Math.max(wa,wb)>MAXW)continue;
+    let cost=Math.abs(wa-wb);if(',.?!"”\'…'.includes(a.replace(/\*/g,'').slice(-1)))cost-=50;if((a.match(/\*/g)||[]).length%2)cost+=120;if(!best||cost<best[0])best=[cost,a,b]}
+  return best?best[1]+'\n'+best[2]:flat}
+function drawTitle(c,t){if(!String(t).includes('\n'))t=balance(c,t);let size=80,lh=112,L;for(;;){c.font=`700 ${size}px GB`;L=wrap(c,parse(t));if(L.length<=3||size<=60)break;size-=6;lh=Math.round(size*1.4)}
   c.textBaseline='alphabetic';L.forEach((ln,i)=>{let x=X0;const y=1111-(L.length-1-i)*lh;for(const o of ln){c.fillStyle=o.r?RED:'#fff';c.fillText(o.c,x,y);x+=c.measureText(o.c).width-2}})}
 function render(cv,cd,scale=1){cv.width=Math.round(W*scale);cv.height=Math.round(H*scale);const c=cv.getContext('2d');c.setTransform(scale,0,0,scale,0,0);c.fillStyle='#111';c.fillRect(0,0,W,H);let s=0;
   if(cd.img){const im=cd.img;s=Math.max(W/im.width,H/im.height)*(cd.zoom||1);const dw=im.width*s,dh=im.height*s;let x=W/2-(cd.fx??.5)*dw,y=H/2-(cd.fy??.45)*dh;x=Math.min(0,Math.max(W-dw,x));y=Math.min(0,Math.max(H-dh,y));c.drawImage(im,x,y,dw,dh)}
@@ -179,7 +184,7 @@ function validate(){let ok=true;if(step===1)ok=!!sel;if(step===2)ok=!!title.trim
 function step1(){const list=data.others;$('s1').innerHTML=list.length?`<p class="hint" style="margin-bottom:8px">썸네일로 만들 이슈를 고르세요.</p><div style="display:grid;gap:8px">${list.map((x,i)=>`<label class="opt"><input type="radio" name="iss" value="${i}"${sel===x?' checked':''}><span>${esc(x.head)}<small>언급 ${x.mentions}곳 · 최초 보도 ${esc(fmt(x.first))}${x.excluded?' · '+esc(x.excluded):''}</small></span></label>`).join('')}</div>`:'<p class="empty">다른 이슈가 없어요.</p>';
   $('s1').querySelectorAll('input').forEach(r=>r.onchange=()=>{sel=list[+r.value];title='';validate()})}
 function step2(){const ts=sel.titles;if(!title)title=ts[0];
-  $('s2').innerHTML=`<p class="hint" style="margin-bottom:8px">제목을 고르고 필요하면 고치세요. *단어* 는 빨간색, 줄바꿈은 그대로 줄바꿈이에요.</p><div style="display:grid;gap:8px">${ts.map((t,i)=>`<label class="opt"><input type="radio" name="tt" value="${i}"${t===title?' checked':''}><span>${esc(plain(t))}</span></label>`).join('')}</div>
+  $('s2').innerHTML=`<p class="hint" style="margin-bottom:8px">제목을 고르고 필요하면 고치세요. *단어* 는 빨간색이에요. 줄바꿈을 지우면 띄어쓰기 자리에서 두 줄 길이가 비슷하게 자동으로 나눠요.</p><div style="display:grid;gap:8px">${ts.map((t,i)=>`<label class="opt"><input type="radio" name="tt" value="${i}"${t===title?' checked':''}><span>${esc(plain(t))}</span></label>`).join('')}</div>
     <textarea id="tedit" rows="3" aria-label="제목 고치기" style="margin-top:10px">${esc(title)}</textarea><p class="count" id="tcount"></p>`;
   const cnt=()=>{const n=plain(title).length;$('tcount').textContent=`${n} / ${maxLen}자`;$('tcount').classList.toggle('bad',n>maxLen);validate()};
   $('s2').querySelectorAll('input').forEach(r=>r.onchange=()=>{title=ts[+r.value];$('tedit').value=title;cnt()});

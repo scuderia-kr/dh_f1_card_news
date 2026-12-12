@@ -5,6 +5,7 @@
 
 웹 페이지(web/index.html)의 캔버스 렌더러와 같은 수치를 써요. 한쪽을 고치면 다른 쪽도 고쳐야 해요.
 """
+import re
 from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFont
@@ -76,6 +77,38 @@ def plain(title):
     return title.replace("*", "").replace("\n", " ")
 
 
+BREAK_AFTER = ',.?!"”\'…'
+
+
+def _w(text):
+    return width(font(SIZE), [(c, False) for c in text.replace("*", "")])
+
+
+def balance(title):
+    """두 줄 길이가 비슷하도록 띄어쓰기 자리에서만 줄을 나눠요. 단어 중간에서는 절대 끊지 않아요.
+
+    문장부호(쉼표·따옴표) 뒤에서 끊으면 조금 우대하고, 빨간 강조(*...*) 한가운데서 끊는 건 피해요.
+    띄어쓰기가 없으면 그대로 한 줄로 두고, 넘치면 check_title이 잡아요.
+    """
+    flat = re.sub(r"\s+", " ", title.replace("\n", " ")).strip()
+    best = None
+    for i, ch in enumerate(flat):
+        if ch != " ":
+            continue
+        a, b = flat[:i], flat[i + 1:]
+        wa, wb = _w(a), _w(b)
+        if max(wa, wb) > MAXW:
+            continue
+        cost = abs(wa - wb)
+        if a.replace("*", "")[-1:] in BREAK_AFTER:
+            cost -= 50
+        if a.count("*") % 2:  # 강조 구간을 가르는 자리
+            cost += 120
+        if best is None or cost < best[0]:
+            best = (cost, a, b)
+    return f"{best[1]}\n{best[2]}" if best else flat
+
+
 def check_title(title):
     """제목 규칙 검사. 문제가 없으면 None, 있으면 이유를 돌려줘요."""
     p = plain(title)
@@ -86,10 +119,13 @@ def check_title(title):
     lines = title.split("\n")
     if len(lines) > 2:
         return "3줄 이상"
-    for ln in lines:
-        w = width(font(SIZE), [(c, False) for c in ln.replace("*", "")])
-        if w > MAXW:
-            return f"한 줄이 너무 김 ({round(w)}px > {MAXW}px)"
+    if len(lines) == 1:
+        return "띄어쓰기가 없어 두 줄로 나눌 수 없음"
+    ws = [_w(ln) for ln in lines]
+    if max(ws) > MAXW:
+        return f"한 줄이 너무 김 ({round(max(ws))}px > {MAXW}px)"
+    if min(ws) < 0.6 * max(ws):
+        return "두 줄 길이 차이가 큼 (띄어쓰기 위치를 바꾸거나 단어를 바꿔 비슷하게)"
     for bad in config.NAME_FIX:
         if bad in title:
             return f"'{bad}' 표기 금지"

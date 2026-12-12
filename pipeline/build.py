@@ -80,6 +80,8 @@ def main(argv=None):
         arts += [a for a in editor.search_rumors(client, now, log=log) if a["url"] not in seen]
         log("2. 이슈 묶기와 제목")
         issues = editor.make_issues(client, arts, log=log)
+    for x in issues:  # 두 줄 균형 맞추기 (단어 중간에서 끊지 않음)
+        x["titles"] = [editor._normalize(t) for t in x["titles"]]
     top, rumors, others = editor.rank(issues, arts, now)
     for i, x in enumerate(top):
         x.update(id=f"t{i + 1}", label=f"{i + 1}위", tag=str(i + 1))

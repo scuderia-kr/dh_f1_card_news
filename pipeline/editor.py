@@ -3,12 +3,13 @@
 순위는 코드가 정해요(rank): 많이 언급될수록 위, 최초 보도가 오래될수록 아래.
 """
 import json
+import re
 from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 
 from . import config
-from .render import check_title
+from .render import balance, check_title
 
 BETAS = ["server-side-fallback-2026-07-01"]
 
@@ -100,10 +101,14 @@ ISSUE_SCHEMA = _obj({"issues": {"type": "array", "items": _obj({
 
 TITLE_RULES = f"""제목 규칙 (꼭 지키기):
 - 한국어. 공백과 문장부호를 포함해 {config.TITLE_MAX}자 이하. 기준: "{config.TITLE_REF}" 보다 길면 안 됨.
-- 두 줄로 쓰고 줄바꿈 자리에 \\n 을 넣기. 한 줄은 12자 안팎.
-- 가장 중요한 단어 하나를 *별표*로 감싸기 (빨간색으로 표시됨). 예: "해밀턴, \\"페라리\\n*30마력* 부족하다\\""
+- 두 줄로 쓰고, 줄을 나눌 자리에 \\n 을 넣기. 두 줄의 길이(글자 폭)가 비슷해야 해요.
+- \\n 은 뜻이 한 번 끊기는 띄어쓰기 자리에만. 단어 중간이나 한 덩어리 표현 안에서 끊지 않기.
+  나쁜 예: `해밀턴 "엔진만 좋\\n았다면, 챔피언"` (단어 중간), `해밀턴 "2년\\n반 젊어졌다"` (2년 반이 갈림), `해밀턴, 겨울\\n동안 준비` (겨울 동안이 갈림)
+  좋은 예: `해밀턴 "엔진만\\n좋았다면 *챔피언*"`, `페라리 내부 *주도권*,\\n해밀턴에게 넘어갔나`
+  길이를 맞추기 어렵다면 단어를 바꿔서라도 비슷하게.
+- 가장 중요한 단어 하나를 *별표*로 감싸기 (빨간색으로 표시됨). 예: "해밀턴, \\"페라리 *30마력* 부족하다\\""
 - 인물 표기: 바수르(바쇠르 금지), 르끌레르(샤를 르끌레르 금지), 해밀턴(루이스 해밀턴 금지). 이름만 쓰기.
-- 형식 예시: 인용형 `빌뇌브, "정치 싸움은\\n해밀턴이 *한 수 위*"` / 질문형 `페라리 내부 *주도권*,\\n해밀턴에게 넘어갔나` / 요약형 `해밀턴의 2027년 숙제,\\n결국은 *파워유닛*`
+- 형식 예시: 인용형 `빌뇌브 "정치 싸움,\\n해밀턴이 *한 수 위*"` / 질문형 `페라리 내부 *주도권*,\\n해밀턴에게 넘어갔나` / 요약형 `해밀턴의 2027 숙제,\\n결국 *파워유닛*`
 - 세 버전은 서로 다른 형식으로. 기사에 없는 말을 따옴표로 지어내지 않기."""
 
 ISSUE_SYSTEM = f"""너는 스쿠데리아 페라리 소식을 전하는 한국 인스타그램 계정(scuderia.kr)의 편집자야.
@@ -145,7 +150,10 @@ FIX_SCHEMA = _obj({"fixes": {"type": "array", "items": _obj({
 def _normalize(t):
     for bad, good in config.NAME_FIX.items():
         t = t.replace(bad, good)
-    return t.replace("\\n", "\n").strip()
+    t = t.replace("\\n", "\n")
+    if "\n" in t:  # Claude가 정한 자리(뜻이 끊기는 곳)를 그대로 쓰고, 길이 균형은 check_title이 검사
+        return "\n".join(re.sub(r"\s+", " ", ln).strip() for ln in t.split("\n") if ln.strip())
+    return balance(t)  # 줄바꿈이 없을 때만 자동으로 나눔
 
 
 def _fix_titles(client, issues, log):
