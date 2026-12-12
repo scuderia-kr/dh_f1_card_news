@@ -135,7 +135,8 @@ def main(argv=None):
             for ti, title in enumerate(x["titles"]):
                 rendered, scale = render.render({"img": img, "fx": p["fx"], "fy": p["fy"],
                                                  "zoom": p["zoom"], "title": title})
-                files.append((f"scuderia_{mmdd}_{x['tag']}-{letter}-{ti + 1}.jpg", _jpeg(rendered, 90)))
+                if letter == "a" and ti < 2:  # 매일 기본안: 이슈마다 사진 1장 × 제목 2개
+                    files.append((f"scuderia_{mmdd}_{x['tag']}-{letter}-{ti + 1}.jpg", _jpeg(rendered, 90)))
             p["upscaled"] = scale > 1.02
             x["photos"].append({k: v for k, v in p.items() if k in (
                 "file", "fx", "fy", "zoom", "credit", "about", "link", "upscaled")})

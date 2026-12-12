@@ -27,6 +27,15 @@ button.pri{background:var(--red);border-color:var(--red);color:#fff}
 button:disabled{opacity:.45;cursor:not-allowed}
 :focus-visible{outline:3px solid #ff6b6b;outline-offset:2px}
 a{color:#ff8a8a}
+.tabs{display:flex;gap:6px;margin:18px 0 4px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--mut);font:700 16px/1 GB,sans-serif;padding:0 14px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair figure{margin:0;display:grid;gap:6px}
+.pair canvas{width:100%;height:auto;aspect-ratio:4/5;border-radius:8px;background:#000;display:block;cursor:zoom-in}
+.pair figcaption{font-size:13px;color:var(--mut)}
+.detail{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:12px}
+.detail[hidden]{display:none}
 .issue{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px;margin-bottom:16px}
 .badge{display:inline-block;font:700 13px/1 GB,sans-serif;background:var(--red);color:#fff;border-radius:6px;padding:5px 7px 4px;margin-right:8px;vertical-align:2px}
 .badge.r{background:#6b4fd6}
@@ -114,11 +123,18 @@ footer{color:var(--mut);font-size:13px;padding:30px 0 40px}
   <p class="meta" id="meta" style="width:100%">불러오는 중…</p>
 </header>
 
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-dash" aria-selected="true" aria-controls="dash">대시보드</button>
+  <button role="tab" id="tab-make" aria-selected="false" aria-controls="make">직접 만들기</button>
+</nav>
+<section id="dash" role="tabpanel" aria-labelledby="tab-dash">
+<div class="cta" style="margin-top:16px"><button class="pri" id="saveall">오늘 썸네일 모두 저장</button><span class="hint">이슈마다 사진 1장 × 제목 2개예요. 썸네일을 누르면 크게 보고 하나씩 저장해요.</span></div>
 <h2>오늘의 <b>소재</b></h2>
 <div id="top"></div>
 <h2><b>찌라시</b></h2>
 <div id="rumors"></div>
-
+</section>
+<section id="make" role="tabpanel" aria-labelledby="tab-make" hidden>
 <h2>다른 이슈</h2>
 <div class="cta"><button class="pri" id="pick">직접 선택하기</button><span class="hint">아래 이슈 중 하나를 골라 제목과 사진을 정하면 썸네일을 만들어요.</span></div>
 <section class="wiz" id="wiz" aria-label="직접 선택하기">
@@ -140,6 +156,7 @@ footer{color:var(--mut);font-size:13px;padding:30px 0 40px}
   <div class="row"><button id="back">이전</button><span class="sp"></span><button id="next" class="pri">다음</button></div>
 </section>
 <div class="others" id="others"></div>
+</section>
 <footer>매일 아침 자동으로 만들어져요. 언급 매체 수가 많고 최초 보도가 최근일수록 위에 와요. 사진은 Scuderia Ferrari 공식 사진을 먼저 쓰고, 없으면 기사 대표 이미지를 써요.</footer>
 </div>
 
@@ -187,23 +204,41 @@ $('share').onclick=async()=>{try{await navigator.share({files:[new File([await b
 /* 오늘의 소재 */
 const fmt=s=>s?s.slice(5,16).replace('T',' ').replace('-','/'):'';
 function srcList(x){return x.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a> ${esc(fmt(s.published))} · ${esc(s.title)}</li>`).join('')}
+const nameOf=(x,pi,ti)=>`scuderia_${day.slice(5).replace('-','')}_${x.tag||x.id}-${'abc'[pi]}-${ti+1}`;
+function thumb(x,p,img,pi,ti,scale){const cv=document.createElement('canvas');const cd={img,fx:p.fx,fy:p.fy,zoom:p.zoom,title:x.titles[ti]};const name=nameOf(x,pi,ti);
+  cv.setAttribute('role','button');cv.tabIndex=0;cv.setAttribute('aria-label',`${x.label} 사진 ${'abc'[pi]} 제목 ${ti+1} 크게 보기`);
+  cv.onclick=()=>openBig(cd,name);cv.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBig(cd,name)}};
+  render(cv,cd,scale);return {cv,cd,name}}
+let daily=[];
 async function issueCard(x,rumor){
   const el=document.createElement('article');el.className='issue';
   el.innerHTML=`<div><h3><span class="badge${rumor?' r':''}">${esc(x.label)}</span>${esc(x.head)}</h3>
     <p class="meta" style="margin-top:6px">언급 ${x.mentions}곳 · 최초 보도 ${esc(fmt(x.first))} (${esc(x.first_source)})</p></div>
+    <div class="pair"></div>
+    <div class="row"><button class="more" aria-expanded="false">상세 제안 받기 · 사진 3장 × 제목 3개</button></div>
+    <div class="detail" hidden>
     <p>${esc(x.summary)}</p>
     <div class="cols"><div class="box"><b>제목 3가지</b><ol>${x.titles.map(t=>`<li>${esc(plain(t))}</li>`).join('')}</ol></div>
     <div class="box"><b>사진</b><ol type="a">${(x.photos||[]).map(p=>`<li>${esc(p.about)} · <a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.credit)}</a>${p.upscaled?' <span class="warn">(확대됨)</span>':''}</li>`).join('')}</ol></div></div>
     <details><summary>출처 ${x.sources.length}건</summary><ul style="font-size:14px;padding-left:20px">${srcList(x)}</ul></details>
-    <div class="ghead"><span>제목 1</span><span>제목 2</span><span>제목 3</span></div><div class="grid"></div>`;
-  const g=el.querySelector('.grid');
-  for(const [pi,p] of (x.photos||[]).entries()){let img=null;try{img=await load(`days/${day}/${p.file}`)}catch(e){}
-    x.titles.forEach((t,ti)=>{const cv=document.createElement('canvas');const cd={img,fx:p.fx,fy:p.fy,zoom:p.zoom,title:t};
-      const name=`scuderia_${day.slice(5).replace('-','')}_${x.tag||x.id}-${'abc'[pi]}-${ti+1}`;
-      cv.setAttribute('role','button');cv.tabIndex=0;cv.setAttribute('aria-label',`${x.label} 사진 ${'abc'[pi]} 제목 ${ti+1} 크게 보기`);
-      cv.onclick=()=>openBig(cd,name);cv.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBig(cd,name)}};
-      render(cv,cd,.3);g.append(cv)})}
+    <div class="ghead"><span>제목 1</span><span>제목 2</span><span>제목 3</span></div><div class="grid"></div></div>`;
+  const imgs=[];for(const p of (x.photos||[])){let img=null;try{img=await load(`days/${day}/${p.file}`)}catch(e){}imgs.push(img)}
+  const pair=el.querySelector('.pair');
+  if(x.photos&&x.photos.length){for(const ti of [0,1]){if(!x.titles[ti])continue;const t=thumb(x,x.photos[0],imgs[0],0,ti,.45);daily.push(t);
+    const f=document.createElement('figure');f.append(t.cv);f.insertAdjacentHTML('beforeend',`<figcaption>제목 ${ti+1}</figcaption>`);pair.append(f)}}
+  else pair.outerHTML='<p class="empty">쓸 만한 사진을 찾지 못했어요. 직접 만들기에서 사진을 올려 주세요.</p>';
+  const btn=el.querySelector('.more'),det=el.querySelector('.detail');let built=false;
+  btn.onclick=()=>{const open=det.hidden;det.hidden=!open;btn.setAttribute('aria-expanded',open);btn.textContent=open?'상세 제안 접기':'상세 제안 받기 · 사진 3장 × 제목 3개';
+    if(open&&!built){built=true;const g=el.querySelector('.grid');(x.photos||[]).forEach((p,pi)=>x.titles.forEach((t,ti)=>g.append(thumb(x,p,imgs[pi],pi,ti,.3).cv)))}};
   return el}
+/* 모두 저장: 휴대폰은 공유 시트(사진 앱에 저장), 컴퓨터는 파일로 내려받기 */
+$('saveall').onclick=async()=>{if(!daily.length)return;const btn=$('saveall');btn.disabled=true;btn.textContent='준비 중…';
+  try{const files=[];for(const t of daily){const cv=document.createElement('canvas');render(cv,t.cd,1);files.push(new File([await new Promise(ok=>cv.toBlob(ok,'image/jpeg',.92))],t.name+'.jpg',{type:'image/jpeg'}))}
+    if(navigator.canShare&&navigator.canShare({files})){try{await navigator.share({files})}catch(e){}}
+    else for(const f of files){const u=URL.createObjectURL(f),a=document.createElement('a');a.href=u;a.download=f.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);await new Promise(r=>setTimeout(r,350))}}
+  finally{btn.disabled=false;btn.textContent='오늘 썸네일 모두 저장'}};
+/* 탭 */
+for(const [b,p] of [['tab-dash','dash'],['tab-make','make']])$(b).onclick=()=>{for(const [b2,p2] of [['tab-dash','dash'],['tab-make','make']]){$(b2).setAttribute('aria-selected',b2===b);$(p2).hidden=p2!==p}};
 
 /* 직접 선택하기 */
 let step=1,sel=null,title='',wcd={img:null,fx:.5,fy:.45,zoom:1,title:''};
@@ -235,7 +270,7 @@ $('wzoom').oninput=e=>{wcd.zoom=+e.target.value;paintW()};
   cv.onpointerup=cv.onpointercancel=()=>drag=null}
 
 /* 날짜 열기 */
-async function openDay(d){day=d;$('meta').textContent='불러오는 중…';
+async function openDay(d){day=d;daily=[];$('meta').textContent='불러오는 중…';
   data=await (await fetch(`days/${d}/data.json`,{cache:'no-cache'})).json();maxLen=data.title_max||22;
   $('meta').textContent=`${d} · ${data.generated.slice(11,16)} 생성 · 소재 ${data.top.length}개 · 찌라시 ${data.rumors.length}개 · 다른 이슈 ${data.others.length}개`;
   for(const [k,rumor] of [['top',false],['rumors',true]]){const box=$(k);box.innerHTML=data[k].length?'':`<p class="empty">${rumor?'오늘은 찌라시가 없어요.':'오늘은 소재가 없어요.'}</p>`;for(const x of data[k])box.append(await issueCard(x,rumor))}
