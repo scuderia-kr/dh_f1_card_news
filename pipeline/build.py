@@ -5,8 +5,10 @@
   python -m pipeline.build --dry-mail      # 메일을 보내지 않고 .work/mail-*.eml 로 저장
 """
 import argparse
+import hashlib
 import io
 import json
+import os
 import shutil
 import sys
 from datetime import datetime, timezone
@@ -49,6 +51,11 @@ def prepare_site():
     site.mkdir(parents=True, exist_ok=True)
     shutil.copytree(config.WEB, site, dirs_exist_ok=True)
     (site / ".nojekyll").write_text("")
+    # 웹 페이지 비밀번호: 비밀번호 자체는 넣지 않고 해시만 넣어요
+    pw = os.environ.get("SITE_PASSWORD", "").strip()
+    gate = hashlib.sha256(("scuderia.kr:" + pw).encode()).hexdigest() if pw else ""
+    page = site / "index.html"
+    page.write_text(page.read_text().replace("__GATE__", gate))
     return site
 
 
@@ -151,7 +158,6 @@ def main(argv=None):
     (site / "days" / "index.json").write_text(json.dumps(days[:config.KEEP_DAYS]))
 
     log("6. 메일")
-    import os
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     pages = os.environ.get("PAGES_URL") or (
         f"https://{repo.split('/')[0]}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")

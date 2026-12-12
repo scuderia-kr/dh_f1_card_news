@@ -73,10 +73,39 @@ input[type=range]{flex:1;accent-color:var(--red);height:44px}
 .dlg.on{display:grid}
 .dlg>div{display:grid;gap:10px;max-width:min(520px,100%);max-height:100%}
 .dlg canvas{width:100%;height:auto;max-height:76vh;object-fit:contain;border-radius:10px;background:#000}
+/* 비밀번호 화면 */
+.gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 20% 0%,#3a0d0d 0%,transparent 60%),var(--bg)}
+.gate[hidden]{display:none}
+.pin-card{width:min(100%,400px);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:32px 24px;text-align:center;box-shadow:0 25px 90px #0008}
+.pin-card .label{font:700 12px/1 GB,sans-serif;letter-spacing:.14em;color:var(--red)}
+.pin-card h2{margin:12px 0 8px}
+.pin-desc{color:var(--mut);font-size:15px;margin:0 0 24px}
+.pin-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pin-row input{width:100%;aspect-ratio:1/1.08;border-radius:12px;border:1px solid var(--line);background:var(--panel2);text-align:center;font:700 clamp(28px,8vw,38px)/1 GB,sans-serif;caret-color:var(--red);padding:0;transition:border-color .2s,background .2s}
+.pin-row input.filled{border-color:var(--mut)}
+.pin-row input:focus-visible{outline:none;border-color:var(--red);box-shadow:0 0 0 3px #df222233}
+.pin-error{min-height:22px;margin:12px 0 0;font-size:14px;font-weight:600;color:#ff8a8a}
+.pin-row.wrong{animation:shake .38s ease}.pin-row.wrong input{border-color:var(--red)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+@media(prefers-reduced-motion:reduce){.pin-row.wrong{animation:none}}
 footer{color:var(--mut);font-size:13px;padding:30px 0 40px}
 </style>
 </head>
 <body>
+<div class="gate" id="gate" hidden>
+  <form class="pin-card" id="pinForm" autocomplete="off" novalidate>
+    <div class="label">SCUDERIA.KR · PRIVATE</div>
+    <h2 id="pinTitle">스쿠데리아 <b>썸네일</b></h2>
+    <p class="pin-desc">비밀번호 4자리를 입력하세요.</p>
+    <div class="pin-row" id="pinRow" role="group" aria-labelledby="pinTitle">
+      <input inputmode="numeric" pattern="[0-9]*" aria-label="비밀번호 첫째 자리" autocomplete="one-time-code">
+      <input inputmode="numeric" pattern="[0-9]*" aria-label="비밀번호 둘째 자리">
+      <input inputmode="numeric" pattern="[0-9]*" aria-label="비밀번호 셋째 자리">
+      <input inputmode="numeric" pattern="[0-9]*" aria-label="비밀번호 넷째 자리">
+    </div>
+    <p class="pin-error" id="pinErr" role="alert"></p>
+  </form>
+</div>
 <div class="wrap">
 <header>
   <h1>스쿠데리아 <b>썸네일</b></h1>
@@ -213,7 +242,22 @@ async function openDay(d){day=d;$('meta').textContent='불러오는 중…';
   $('others').innerHTML=data.others.map(x=>`<div class="other"><h3>${esc(x.head)}</h3><p class="meta">언급 ${x.mentions}곳 · 최초 보도 ${esc(fmt(x.first))}${x.excluded?' · '+esc(x.excluded):''}</p><details><summary>출처 ${x.sources.length}건</summary><ul style="padding-left:20px">${srcList(x)}</ul></details></div>`).join('')||'<p class="empty">다른 이슈가 없어요.</p>';
   $('wiz').classList.remove('on')}
 
-(async()=>{try{await document.fonts.load('700 80px GB')}catch(e){}
+/* 비밀번호: 빌드할 때 GitHub 비밀값 SITE_PASSWORD의 해시가 아래에 들어가요. 비어 있으면 잠금 없음. */
+const GATE='__GATE__';
+const sha=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('scuderia.kr:'+t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+function unlock(){return new Promise(ok=>{
+  if(!GATE||GATE.startsWith('__')||localStorage.getItem('scud-gate')===GATE)return ok();
+  const g=$('gate'),ins=[...$('pinRow').querySelectorAll('input')];g.hidden=false;document.querySelector('.wrap').inert=true;ins[0].focus();
+  const check=async()=>{const pin=ins.map(i=>i.value).join('');if(pin.length<4)return;
+    if(await sha(pin)===GATE){localStorage.setItem('scud-gate',GATE);g.hidden=true;document.querySelector('.wrap').inert=false;ok()}
+    else{$('pinErr').textContent='비밀번호가 맞지 않아요.';$('pinRow').classList.remove('wrong');void $('pinRow').offsetWidth;$('pinRow').classList.add('wrong');ins.forEach(i=>{i.value='';i.classList.remove('filled')});ins[0].focus()}};
+  ins.forEach((inp,i)=>{
+    inp.oninput=()=>{const d=inp.value.replace(/\D/g,'');if(d.length>1){d.slice(0,4).split('').forEach((c,k)=>{if(ins[k]){ins[k].value=c;ins[k].classList.add('filled')}});ins[Math.min(3,d.length-1)].focus();check();return}
+      inp.value=d;inp.classList.toggle('filled',!!d);$('pinErr').textContent='';if(d&&i<3)ins[i+1].focus();check()};
+    inp.onkeydown=e=>{if(e.key==='Backspace'&&!inp.value&&i>0){ins[i-1].value='';ins[i-1].classList.remove('filled');ins[i-1].focus()}}});
+  $('pinForm').onsubmit=e=>{e.preventDefault();check()}})}
+
+(async()=>{await unlock();try{await document.fonts.load('700 80px GB')}catch(e){}
   [top,dim]=await Promise.all([load('img/topbar.png'),load('img/dim.png')]);
   let days=[];try{days=await (await fetch('days/index.json',{cache:'no-cache'})).json()}catch(e){}
   if(!days.length){$('meta').textContent='아직 만들어진 날이 없어요. GitHub Actions에서 첫 실행을 기다려 주세요.';$('pick').disabled=true;return}

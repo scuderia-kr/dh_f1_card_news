@@ -220,7 +220,8 @@ def download(pick):
                 err = e
         else:
             raise err
-        if pick["kind"] == "web" and max(render.W / img.width, render.H / img.height) > 1.05:
-            raise ValueError(f"화질 부족 {img.width}x{img.height}")
         img.save(path, quality=94)
-    return Image.open(path)
+    img = Image.open(path)
+    if pick["kind"] == "web" and max(render.W / img.width, render.H / img.height) > 1.05:
+        raise ValueError(f"화질 부족 {img.width}x{img.height}")  # 확대해야 하는 사진은 안 씀
+    return img
