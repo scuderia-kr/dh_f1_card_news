@@ -59,6 +59,42 @@ def prepare_site():
     return site
 
 
+def history(site, day, n_days=config.DEDUP_DAYS):
+    """지난 며칠 동안 이미 다룬 기사 주소, 이슈 제목, 쓴 사진."""
+    h = {"urls": set(), "heads": [], "photos": []}
+    root = site / "days"
+    if not root.exists():
+        return h
+    days = sorted((d.name for d in root.iterdir() if d.is_dir() and d.name < day), reverse=True)[:n_days]
+    for d in days:
+        try:
+            data = json.loads((root / d / "data.json").read_text())
+        except Exception:
+            continue
+        for k in ("top", "rumors", "others"):
+            for x in data.get(k, []):
+                h["urls"].update(s["url"] for s in x.get("sources", []))
+                h["heads"].append(f"{d} {x['head']}")
+        for x in data.get("top", []) + data.get("rumors", []):
+            h["photos"] += x.get("photos", [])
+    return h
+
+
+def used_photo_keys(prev_photos, cat):
+    """지난 날 쓴 사진. 예전 기록엔 key가 없어서 기사 주소·초점 위치로 공식 사진을 찾아요."""
+    keys = set()
+    for p in prev_photos:
+        if p.get("key"):
+            keys.add(p["key"])
+        elif "기사 이미지" in p.get("credit", ""):
+            keys.add("link:" + p.get("link", ""))
+        else:
+            for name, c in cat["photos"].items():
+                if c.get("article") == p.get("link") and abs(c["fx"] - p["fx"]) < 1e-6 and abs(c["fy"] - p["fy"]) < 1e-6:
+                    keys.add(name)
+    return keys
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--mock")
@@ -78,15 +114,28 @@ def main(argv=None):
         shutil.rmtree(out)
     (out / "p").mkdir(parents=True)
 
-    log(f"[{day}] 1. 뉴스 수집")
+    prev = history(site, day)
+    log(f"[{day}] 1. 뉴스 수집 (지난 {config.DEDUP_DAYS}일 기사 {len(prev['urls'])}건·이슈 {len(prev['heads'])}개는 빼요)")
     if not args.mock:
         import anthropic
         client = anthropic.Anthropic()
         arts = news.collect(now, log=log)
         seen = {a["url"] for a in arts}
         arts += [a for a in editor.search_rumors(client, now, log=log) if a["url"] not in seen]
+        before = len(arts)
+        arts = [a for a in arts if a["url"] not in prev["urls"]]
+        log(f"  지난 날 이미 모은 기사 {before - len(arts)}건 제외 → {len(arts)}건")
         log("2. 이슈 묶기와 제목")
-        issues = editor.make_issues(client, arts, log=log)
+        issues = editor.make_issues(client, arts, prev=prev["heads"], log=log)
+    # 중복 제거: 지난 날 모은 기사는 빼고, 지난 날 다룬 이야기와 같은 이슈도 빼요
+    kept = []
+    for x in issues:
+        x["article_ids"] = [i for i in x["article_ids"] if 0 <= i < len(arts) and arts[i]["url"] not in prev["urls"]]
+        if x.get("repeat_of"):
+            log(f"  지난 날 다룬 이슈라 제외: {x['head']} (= {x['repeat_of']})")
+        elif x["article_ids"]:
+            kept.append(x)
+    issues = kept
     for x in issues:  # 두 줄 균형 맞추기 (단어 중간에서 끊지 않음)
         x["titles"] = [editor._normalize(t) for t in x["titles"]]
     top, rumors, others = editor.rank(issues, arts, now)
@@ -108,7 +157,8 @@ def main(argv=None):
     photos.save_catalog(cat)
 
     log("4. 썸네일")
-    used, files, mmdd = set(), [], day[5:].replace("-", "")
+    used, files, mmdd = used_photo_keys(prev["photos"], cat), [], day[5:].replace("-", "")
+    log(f"  지난 날 쓴 사진 {len(used)}장은 빼요")
     for x in top + rumors:
         # 공식 인물 사진 → 기사 대표 이미지 → 공식 팀·머신 사진 순으로, 3장이 될 때까지
         picks = photos.choose(cat, x, used, n=6)
@@ -117,7 +167,8 @@ def main(argv=None):
         x["photos"], tried = [], set()
         for p in picks:
             key = p.get("name") or p.get("url")
-            if key in tried:
+            # 오늘 다른 이슈에 쓴 사진, 지난 날 쓴 사진은 다시 쓰지 않음
+            if key in tried or key in used or (p["kind"] == "web" and "link:" + p.get("link", "") in used):
                 continue
             tried.add(key)
             try:
@@ -127,7 +178,8 @@ def main(argv=None):
                 if p["kind"] == "official":
                     cat["photos"][p["name"]]["usable"] = False
                 continue
-            used.add(p.get("name") or p.get("url"))
+            used.add(key)
+            p["key"] = key
             letter = "abc"[len(x["photos"])]
             p["file"] = f"p/{x['id']}{letter}.jpg"
             (out / p["file"]).write_bytes(web_copy(img))
@@ -139,7 +191,7 @@ def main(argv=None):
                     files.append((f"scuderia_{mmdd}_{x['tag']}-{letter}-{ti + 1}.jpg", _jpeg(rendered, 90)))
             p["upscaled"] = scale > 1.02
             x["photos"].append({k: v for k, v in p.items() if k in (
-                "file", "fx", "fy", "zoom", "credit", "about", "link", "upscaled")})
+                "file", "fx", "fy", "zoom", "credit", "about", "link", "upscaled", "key")})
             if len(x["photos"]) == 3:
                 break
         log(f"  {x['label']}: 사진 {len(x['photos'])}장 · {x['head']}")

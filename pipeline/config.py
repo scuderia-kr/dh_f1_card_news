@@ -19,6 +19,7 @@ FRESH_HOURS = 48     # 이 안에 기사가 하나도 없는 이슈는 오늘 �
 STALE_HOURS = 72     # 최초 보도가 이보다 오래된 이슈는 '늦은 이야기'로 보고 제외
 TOP_N, RUMOR_N = 3, 2
 KEEP_DAYS = 14       # 웹 페이지에 남겨 둘 날짜 수
+DEDUP_DAYS = 7       # 지난 7일 동안 다룬 기사·이슈·사진은 다시 쓰지 않아요
 
 FEEDS = {
     "Autosport": "https://www.autosport.com/rss/f1/news/",

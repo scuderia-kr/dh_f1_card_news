@@ -97,6 +97,7 @@ ISSUE_SCHEMA = _obj({"issues": {"type": "array", "items": _obj({
     "people": PEOPLE,
     "article_ids": {"type": "array", "items": {"type": "integer"}},
     "titles": {"type": "array", "items": STR},
+    "repeat_of": STR,
 })}})
 
 TITLE_RULES = f"""제목 규칙 (꼭 지키기):
@@ -123,8 +124,9 @@ def _line(i, a):
     return f"[{i}] {t} KST | {a['source']} | {a['title']} — {a['summary'][:220]}{tag}"
 
 
-def make_issues(client, articles, log=print):
+def make_issues(client, articles, prev=(), log=print):
     listing = "\n".join(_line(i, a) for i, a in enumerate(articles))
+    prev_list = "\n".join(f"- {h}" for h in prev) or "(없음)"
     prompt = f"""아래는 지난 며칠간 나온 F1 기사 목록이야. 페라리·르끌레르·해밀턴·바수르와 직접 관련된 기사만 써.
 
 할 일:
@@ -133,6 +135,11 @@ def make_issues(client, articles, log=print):
 3. head: 이슈를 한국어 한 줄로 (35자 이내). summary: 한국어 2문장.
 4. people: 제목에 등장하는 인물 (leclerc, hamilton, vasseur 중). 제목에 이 세 사람이 없으면 빈 배열.
 5. titles: 제목 3개.
+6. repeat_of: 아래 '이전에 이미 다룬 이슈'와 같은 이야기면 그 이슈의 제목을 그대로 적기. 새 이야기면 빈 문자열.
+   같은 인물이라도 새 사건·새 발언·새 결과라면 새 이야기. 같은 사건을 다른 매체가 뒤늦게 옮기거나 덧붙인 정도면 같은 이야기.
+
+이전에 이미 다룬 이슈 (최근 며칠):
+{prev_list}
 
 기사 목록:
 {listing}"""

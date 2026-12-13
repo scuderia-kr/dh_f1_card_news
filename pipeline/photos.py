@@ -170,7 +170,7 @@ def choose(cat, issue, used, n=3, generic=False):
         rank = {"team": 0, "celebration": 1, "car": 2, "portrait": 3, "other": 4}
         order = sorted(pool, key=lambda kp: (rank[kp[1]["scene"]], len(kp[1]["people"]) == 1))
     fresh = [kp for kp in order if kp[0] not in used]
-    picks = (fresh + [kp for kp in order if kp[0] in used])[:n]
+    picks = fresh[:n]  # 이미 쓴 사진은 후보에서 빼요
     return [{"kind": "official", "name": k, "fx": p["fx"], "fy": p["fy"], "zoom": 1,
              "credit": "Scuderia Ferrari 공식 · " + p["date"][:10],
              "about": "+".join(config.PEOPLE_KO[w] for w in p["people"]) or {"team": "팀", "celebration": "축하",
