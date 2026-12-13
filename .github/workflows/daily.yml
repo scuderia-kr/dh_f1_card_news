@@ -2,7 +2,7 @@ name: 매일 썸네일 만들기
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # 매일 07:00 (한국 시간). UTC 기준이라 22시예요.
+    - cron: "0 21 * * *"   # 매일 06:00 (한국 시간). UTC 기준이라 전날 21시예요.
   workflow_dispatch:        # GitHub에서 'Run workflow' 버튼으로 바로 실행
 
 permissions:
