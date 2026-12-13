@@ -2,7 +2,11 @@ name: 매일 썸네일 만들기
 
 on:
   schedule:
-    - cron: "0 21 * * *"   # 매일 06:00 (한국 시간). UTC 기준이라 전날 21시예요.
+    # 한국 시간 기준. GitHub 예약 실행은 정각에 몰려 늦거나 빠질 때가 있어서 세 번 걸어 둬요.
+    # 앞선 실행이 오늘 결과를 이미 만들었으면 뒤의 실행은 바로 끝나요(비용 없음).
+    - cron: "3 21 * * *"    # 06:03
+    - cron: "37 21 * * *"   # 06:37 (예비)
+    - cron: "17 22 * * *"   # 07:17 (예비)
   workflow_dispatch:        # GitHub에서 'Run workflow' 버튼으로 바로 실행
 
 permissions:
@@ -33,7 +37,17 @@ jobs:
             || mkdir -p site
           rm -rf site/.git
 
+      - name: 오늘 결과가 이미 있으면 예비 실행은 건너뛰기
+        id: guard
+        run: |
+          today=$(TZ=Asia/Seoul date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "site/days/$today/data.json" ]; then
+            echo "오늘($today) 결과가 이미 있어 건너뜀"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: 소재 만들기와 메일 보내기
+        if: steps.guard.outputs.skip != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
@@ -44,6 +58,7 @@ jobs:
         run: python -m pipeline.build
 
       - name: 웹 페이지 올리기 (gh-pages 브랜치, 기록 없이 덮어쓰기)
+        if: steps.guard.outputs.skip != 'true'
         run: |
           cd site
           git init -q -b gh-pages
