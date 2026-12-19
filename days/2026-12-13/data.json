@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T15:59+09:00",
+ "title_max": 22,
+ "top": [
+  {
+   "id": "t1",
+   "tag": "1",
+   "label": "1위",
+   "head": "해밀턴, F1 외 레이스 출전은 '아직은' 계획 없어",
+   "summary": "알론소는 다카르에 나서고 베르스타펜도 F1 밖 레이스에 도전하지만 해밀턴은 당분간 그 흐름을 따르지 않겠다고 밝혔습니다. 다만 '지금은'이라는 단서를 달아 향후 가능성은 열어뒀습니다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 2,
+   "first": "2026-12-12T23:00+09:00",
+   "first_source": "Autosport",
+   "age_hours": 17.0,
+   "score": 2.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Autosport",
+     "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+     "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-12T23:00+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+     "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-12T23:00+09:00"
+    }
+   ],
+   "titles": [
+    "알론소·베르스타펜과\n다른 해밀턴의 *선택*",
+    "해밀턴 외부 레이스\n*언젠가는* 볼 수 있나",
+    "해밀턴이 *외도*를\n미루는 이유"
+   ],
+   "photos": [
+    {
+     "fx": 0.5,
+     "fy": 0.2,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-01",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/mexico-city-grand-prix-2026-saturday-report",
+     "key": "261031_R19_MEXICO_DP_JD34037",
+     "file": "p/t1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.78,
+     "fy": 0.31,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-26",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-sunday-report",
+     "key": "261025_R18_USA_AT-3546",
+     "file": "p/t1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.38,
+     "fy": 0.3,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-11",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-race-report",
+     "key": "261011_R17_SINGAPORE_DP_AV5_0116",
+     "file": "p/t1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "tag": "2",
+   "label": "2위",
+   "head": "파트레세 \"차 빨라지면 르끌레르·해밀턴 중 택해야\"",
+   "summary": "리카르도 파트레세는 페라리가 빠른 차를 갖게 되면 르끌레르와 해밀턴 사이에서 곧바로 명확한 서열을 정해야 한다고 주장했습니다. 두 드라이버의 경쟁이 팀의 발목을 잡지 않도록 해야 한다는 의견입니다.",
+   "kind": "news",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-13T15:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 1.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton”",
+     "url": "https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton",
+     "published": "2026-12-13T15:00+09:00"
+    }
+   ],
+   "titles": [
+    "파트레세 \"페라리는\n둘 중 *하나* 골라야\"",
+    "르끌레르냐 해밀턴이냐\n*서열* 정할 때 왔나",
+    "차가 빨라지면\n*서열 정리*가 먼저"
+   ],
+   "photos": [
+    {
+     "fx": 0.36,
+     "fy": 0.18,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-26",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-sunday-report",
+     "key": "261025_R18_USA_DP_VA1_7160",
+     "file": "p/t2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.53,
+     "fy": 0.3,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-23",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-friday-report",
+     "key": "261023_R18_USA_AC_CAT5426",
+     "file": "p/t2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.48,
+     "fy": 0.42,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-23",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-friday-report",
+     "key": "261023_R18_USA_AT-5937",
+     "file": "p/t2c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "tag": "3",
+   "label": "3위",
+   "head": "볼프 \"드라이버들은 상처받은 아이들\"",
+   "summary": "메르세데스 팀 대표 토토 볼프가 해밀턴과 르끌레르의 결투 이후 팀 동료 간 라이벌 관계에 대한 생각을 밝혔습니다. 그는 드라이버들을 '상처받은 아이들'에 비유하며 이들을 관리하는 어려움을 솔직하게 말했습니다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-13T15:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 1.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Rivalità tra compagni di squadra, Wolff schietto: “I piloti sono ragazzini traumatizzati”",
+     "url": "https://www.formulapassion.it/f1/f1-news/wolff-rivalita-tra-compagni-di-squadra-piloti-sono-ragazzini-traumatizzati",
+     "published": "2026-12-13T15:00+09:00"
+    }
+   ],
+   "titles": [
+    "볼프 \"드라이버는\n*상처받은* 아이들\"",
+    "해밀턴 옛 보스가 본\n팀 동료 *라이벌전*",
+    "팀 동료 *라이벌전*,\n어떻게 다뤄야 하나"
+   ],
+   "photos": [
+    {
+     "fx": 0.48,
+     "fy": 0.2,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-11",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-race-report",
+     "key": "261011_R17_SINGAPORE_DP_VA1_7623",
+     "file": "p/t3a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.28,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-04",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/bahrain-grand-prix-2026-sunday-report",
+     "key": "261004_R16_BAHREINSEPANG_DP_XB3_0384-2",
+     "file": "p/t3b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.6,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-06",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-sunday-report",
+     "key": "261206_R23_ABUDHABI_DP_FGOO8983",
+     "file": "p/t3c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "rumors": [],
+ "others": [
+  {
+   "id": "o1",
+   "tag": "",
+   "label": "",
+   "head": "호너의 페라리 관련 발언, 이탈리아 언론서 역풍",
+   "summary": "올해 초 페라리 수장 후보로 이름을 올리는 듯한 발언을 했던 크리스티안 호너가 이탈리아 언론의 거센 비판을 받고 있습니다. 당시 발언은 페라리와 바수르 체제에 큰 파장을 일으켰고, 언론은 이를 '불쾌한 폭발'이라고 표현했습니다.",
+   "kind": "news",
+   "people": [],
+   "mentions": 1,
+   "first": "2026-12-13T04:58+09:00",
+   "first_source": "GPFans",
+   "age_hours": 11.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "GPFans",
+     "title": "Christian Horner's Ferrari intervention backfires after 'unpleasant outburst'",
+     "url": "https://www.gpfans.com/en/f1-news/1094156/christian-horner-ferrari-intervention-backfires-unpleasant-outburst-verdict/",
+     "published": "2026-12-13T04:58+09:00"
+    },
+    {
+     "source": "GPFans",
+     "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
+     "url": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
+     "published": "2026-12-13T15:27+09:00"
+    }
+   ],
+   "titles": [
+    "페라리 넘본 호너,\n이탈리아서 *역풍*",
+    "호너의 페라리 *개입*,\n결국 자충수였나",
+    "이탈리아 언론,\n호너 발언에 *맹폭*"
+   ]
+  },
+  {
+   "id": "o2",
+   "tag": "",
+   "label": "",
+   "head": "카마라 \"카타르 탈진 후 해밀턴이 찾아와 줬다\"",
+   "summary": "페라리 주니어이자 하스 신인인 라파엘 카마라는 혹독했던 카타르 GP 후 해밀턴이 직접 찾아와 상태를 살폈다고 밝혔습니다. 해밀턴이 후배 드라이버를 챙긴 일화가 공개된 것입니다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-13T00:00+09:00",
+   "first_source": "Motorsport Week",
+   "age_hours": 16.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport Week",
+     "title": "Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion",
+     "url": "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/",
+     "published": "2026-12-13T00:00+09:00"
+    }
+   ],
+   "titles": [
+    "카타르 탈진한 신인\n해밀턴이 *먼저* 찾았다",
+    "페라리 후배 *카마라*\n해밀턴에게 받은 도움",
+    "카마라가 털어놓은\n해밀턴의 *배려*"
+   ]
+  },
+  {
+   "id": "o3",
+   "tag": "",
+   "label": "",
+   "head": "르끌레르, 해밀턴과의 '긴장감'에 대한 생각 밝혀",
+   "summary": "2026년 여러 차례 충돌했던 르끌레르와 해밀턴은 시즌 막판 화합하는 분위기로 한 해를 마쳤습니다. 르끌레르는 두 사람 사이에 흐른 긴장감에 대해 자신의 생각을 직접 밝혔습니다.",
+   "kind": "news",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T17:11+09:00",
+   "first_source": "PlanetF1",
+   "age_hours": 22.8,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "PlanetF1",
+     "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory",
+     "url": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
+     "published": "2026-12-12T17:11+09:00"
+    }
+   ],
+   "titles": [
+    "르끌레르가 말한\n해밀턴과의 *긴장감*",
+    "르끌레르와 해밀턴,\n*갈등*은 끝났을까",
+    "충돌 잦던 두 사람,\n*화합*으로 시즌 마감"
+   ]
+  },
+  {
+   "id": "o4",
+   "tag": "",
+   "label": "",
+   "head": "르끌레르, 아부다비서 최대 15마력 열세였다는 분석",
+   "summary": "이탈리아 매체 Formu1a.uno는 르끌레르가 아부다비에서 최대 15마력의 파워 열세를 안고 달렸다고 분석했습니다. 르끌레르는 커리어 두 번째로 팀 동료에게 시즌 순위에서 밀렸고, 올해 폴 포지션도 한 번도 얻지 못했습니다.",
+   "kind": "news",
+   "people": [
+    "leclerc"
+   ],
+   "mentions": 1,
+   "first": "2026-12-10T18:00+09:00",
+   "first_source": "Formu1a.uno",
+   "age_hours": 70.0,
+   "score": 0,
+   "excluded": "48시간 안 새 기사 없음",
+   "sources": [
+    {
+     "source": "Formu1a.uno",
+     "title": "Leclerc, fino a 15 cavalli di deficit ad Abu Dhabi: cos’è successo?",
+     "url": "https://autoracer.it/ferrari-leclerc-power-unit-15-cavalli-abu-dhabi/",
+     "published": "2026-12-10T18:00+09:00"
+    }
+   ],
+   "titles": [
+    "르끌레르의 아부다비,\n최대 *15마력* 손해",
+    "르끌레르 마지막 주말\n*발목* 잡은 건 무엇",
+    "*폴 0회*로 끝난\n르끌레르의 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T13:05+09:00",
+ "title_max": 22,
+ "top": [
+  {
+   "id": "t1",
+   "tag": "1",
+   "label": "1위",
+   "head": "바수르 \"2027 개선할 부분은 분명하다\"",
+   "summary": "바수르는 페라리가 2027 시즌에 어떤 약점을 고쳐야 하는지 꽤 분명하다고 밝혔다. 대규모 규정 변화가 있었던 2026년보다 다음 시즌으로의 전환이 훨씬 수월하다는 설명이다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 2,
+   "first": "2026-12-10T18:05+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 43.0,
+   "score": 1.52,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
+     "url": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-10T18:05+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+     "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-10T18:13+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 \"2027년\n개선점은 *분명*\"",
+    "페라리의 2027,\n*약점* 극복할 수 있나",
+    "바수르가 본 2027,\n과제는 *명확*"
+   ],
+   "photos": [
+    {
+     "fx": 0.3,
+     "fy": 0.35,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-06",
+     "about": "팀",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-sunday-report",
+     "file": "p/t1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.47,
+     "fy": 0.33,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-28",
+     "about": "르끌레르+해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/qatar-grand-prix-2026-saturday-report",
+     "file": "p/t1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.35,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-17",
+     "about": "르끌레르+해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-preview",
+     "file": "p/t1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "tag": "2",
+   "label": "2위",
+   "head": "해밀턴의 몬자 F40 등장, 실제 주행은 200m",
+   "summary": "해밀턴이 이탈리아 GP 당시 페라리 F40을 몰고 등장했던 장면에 대해 실제로는 200m 정도만 운전했다고 밝혔다. 화제를 모은 입성 장면의 뒷이야기다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T01:00+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 12.1,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
+     "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-12T01:00+09:00"
+    }
+   ],
+   "titles": [
+    "몬자 F40 입성,\n실제 주행은 *200m*",
+    "해밀턴의 F40,\n정말 *직접* 몰고 왔나",
+    "해밀턴 \"F40으로\n*200m*만 달렸다\""
+   ],
+   "photos": [
+    {
+     "fx": 0.4,
+     "fy": 0.5,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-06",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-sunday-report",
+     "file": "p/t2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.53,
+     "fy": 0.3,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-06",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-sunday-report",
+     "file": "p/t2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.42,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "file": "p/t2c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "tag": "3",
+   "label": "3위",
+   "head": "해밀턴, 2027 타이틀 도전 위한 겨울 청사진",
+   "summary": "페라리 첫해를 힘들게 보냈던 해밀턴이 2026 시즌을 마치고 2027 타이틀 도전을 위한 겨울 계획을 밝혔다. 1년 전과 달리 한층 자신감 있는 모습이다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T00:24+09:00",
+   "first_source": "F1i",
+   "age_hours": 12.7,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1i",
+     "title": "Hamilton maps out his winter blueprint for 2027 Ferrari title charge",
+     "url": "https://f1i.com/news/580195-hamilton-maps-out-his-winter-blueprint-for-2027-ferrari-title-charge.html",
+     "published": "2026-12-12T00:24+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴의 *청사진*,\n2027 타이틀 겨냥",
+    "2027년 해밀턴,\n*챔피언* 도전 가능할까",
+    "작년엔 상처투성이,\n올겨울은 *타이틀* 준비"
+   ],
+   "photos": [
+    {
+     "fx": 0.43,
+     "fy": 0.27,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "file": "p/t3a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.35,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-08",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paulo-grand-prix-2026-sunday-report",
+     "file": "p/t3b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.48,
+     "fy": 0.55,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-04",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paolo-grand-prix-2026-preview",
+     "file": "p/t3c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "rumors": [
+  {
+   "id": "r1",
+   "tag": "R1",
+   "label": "찌라시 1",
+   "head": "\"르끌레르, 넘버원 지위 해밀턴에 넘어갔다고 느껴\" 보도",
+   "summary": "이탈리아 아우토스프린트를 인용한 보도에 따르면 르끌레르는 페라리에서 우선권을 잃었고 사실상 해밀턴이 1순위가 됐다고 느끼고 있다. 출처가 한 단계 건너온 미확인 보도다.",
+   "kind": "rumor",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T13:05+09:00",
+   "first_source": "ScuderiaFans (citing Autosprint)",
+   "age_hours": 0.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "ScuderiaFans (citing Autosprint)",
+     "title": "Charles Leclerc reportedly believes Ferrari has shifted its number one driver status to Lewis Hamilton",
+     "url": "https://scuderiafans.com/charles-leclerc-reportedly-believes-ferrari-has-shifted-its-number-one-driver-status-to-lewis-hamilton/",
+     "published": "2026-12-12T13:05+09:00"
+    }
+   ],
+   "titles": [
+    "르끌레르, 페라리의\n*넘버원* 자리 잃었나",
+    "이탈리아發 보도,\n르끌레르의 *상실감*",
+    "해밀턴이 *1순위*?\n르끌레르의 속내"
+   ],
+   "photos": [
+    {
+     "fx": 0.25,
+     "fy": 0.3,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-06",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-sunday-report",
+     "file": "p/r1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.6,
+     "fy": 0.36,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "file": "p/r1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.49,
+     "fy": 0.33,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-20",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-friday-report",
+     "file": "p/r1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "tag": "R2",
+   "label": "찌라시 2",
+   "head": "\"해밀턴, 르끌레르와 충돌 막으려 2027 계획 논의 원해\"",
+   "summary": "신뢰도 낮은 매체 보도에 따르면 해밀턴은 르끌레르와의 충돌이 재발하지 않도록 비시즌 동안 페라리와 2027 계획을 논의하고 싶어 한다. 확인되지 않은 내용이다.",
+   "kind": "rumor",
+   "people": [
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T13:05+09:00",
+   "first_source": "El-Balad.com",
+   "age_hours": 0.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "El-Balad.com",
+     "title": "Vasseur On Lewis Hamilton 2026: Hamilton wants Ferrari to discuss his 2027 plan",
+     "url": "https://www.el-balad.com/17074693",
+     "published": "2026-12-12T13:05+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴의 요구,\n르끌레르와 *교통정리*?",
+    "충돌 막으려면\n*사전 협의*부터",
+    "해밀턴이 원하는\n2027 *작전 회의*"
+   ],
+   "photos": [
+    {
+     "fx": 0.45,
+     "fy": 0.55,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-08",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paulo-grand-prix-2026-sunday-report",
+     "file": "p/r2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.52,
+     "fy": 0.42,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-02",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/mexico-city-grand-prix-2026-sunday-report",
+     "file": "p/r2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.45,
+     "fy": 0.3,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-01",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/mexico-city-grand-prix-2026-saturday-report",
+     "file": "p/r2c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "id": "o1",
+   "tag": "",
+   "label": "",
+   "head": "바수르 유임 이유는 '후임 부재'? 이탈리아 기자 분석",
+   "summary": "이탈리아 기자 알베르토 사바티니는 페라리가 바수르를 교체하지 않는 이유가 마땅한 후임이 없기 때문이라고 주장했다. 그는 바수르가 경영진으로부터 얼마나 지지를 받고 있는지에도 의문을 제기했다.",
+   "kind": "rumor",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-12T13:05+09:00",
+   "first_source": "ScuderiaFans (citing Italian journalist Alberto Sabbatini)",
+   "age_hours": 0.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "ScuderiaFans (citing Italian journalist Alberto Sabbatini)",
+     "title": "Fred Vasseur's Ferrari future: Alberto Sabbatini explains why the team has not replaced him",
+     "url": "https://scuderiafans.com/fred-vasseurs-ferrari-future-alberto-sabbatini-explains-why-the-team-has-not-replaced-him/",
+     "published": "2026-12-12T13:05+09:00"
+    }
+   ],
+   "titles": [
+    "바수르가 남은 이유,\n*후임*이 없어서?",
+    "伊 기자 \"바수르,\n*대체자*가 없을 뿐\"",
+    "흔들리는 바수르,\n*내부 지지*도 의문"
+   ]
+  },
+  {
+   "id": "o2",
+   "tag": "",
+   "label": "",
+   "head": "르끌레르 \"아빠가 돼도 운전엔 영향 없다\"",
+   "summary": "르끌레르는 아버지가 된 뒤에도 드라이빙에는 아무 영향이 없다고 말했다. 아빠가 되면 드라이버가 느려진다는 속설은 더 위험했던 시대의 얘기라고 반박했다.",
+   "kind": "news",
+   "people": [
+    "leclerc"
+   ],
+   "mentions": 1,
+   "first": "2026-12-11T20:31+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 16.6,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
+     "url": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-11T20:31+09:00"
+    }
+   ],
+   "titles": [
+    "르끌레르 \"아빠 돼도\n*운전*엔 영향 없다\"",
+    "아빠 되면 느려진다?\n르끌레르의 *반박*",
+    "아빠 F1 드라이버,\n느려진다는 건 *옛말*"
+   ]
+  },
+  {
+   "id": "o3",
+   "tag": "",
+   "label": "",
+   "head": "파머 \"해밀턴 다시 우승할지 확신 못 했다\"",
+   "summary": "F1 해설가 졸리언 파머는 해밀턴의 힘들었던 페라리 첫해 이후 그가 다시 그랑프리에서 우승할 수 있을지 확신하지 못했다고 고백했다. 그는 해밀턴의 우승을 2026 시즌 하이라이트로 꼽았다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-11T20:19+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 16.8,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
+     "url": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-11T20:19+09:00"
+    }
+   ],
+   "titles": [
+    "파머 \"해밀턴 우승,\n*확신* 못 했다\"",
+    "끝난 줄 알았던\n해밀턴, *부활*했나",
+    "파머도 *의심*했던\n해밀턴의 우승"
+   ]
+  },
+  {
+   "id": "o4",
+   "tag": "",
+   "label": "",
+   "head": "2026 드라이버 평점, 해밀턴이 르끌레르 앞섰다",
+   "summary": "PlanetF1이 발표한 2026 시즌 드라이버 평점 톱10에서 해밀턴이 르끌레르를 앞섰다. 신임 챔피언 안토넬리는 1위를 놓쳤다.",
+   "kind": "news",
+   "people": [
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 1,
+   "first": "2026-12-11T20:03+09:00",
+   "first_source": "PlanetF1",
+   "age_hours": 17.0,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "PlanetF1",
+     "title": "F1 2026 season driver ratings top 10: Hamilton outclasses Leclerc, Antonelli beaten to top spot",
+     "url": "https://www.planetf1.com/features/f1-2026-season-driver-ratings-top-10-drivers",
+     "published": "2026-12-11T20:03+09:00"
+    }
+   ],
+   "titles": [
+    "시즌 평점 대결,\n해밀턴이 *판정승*",
+    "팀 내 대결 승자,\n결국 *해밀턴*인가",
+    "시즌 평점 공개,\n해밀턴 *르끌레르* 제쳐"
+   ]
+  },
+  {
+   "id": "o5",
+   "tag": "",
+   "label": "",
+   "head": "해밀턴 \"엔진만 좋았다면 페라리가 챔피언\"",
+   "summary": "해밀턴은 페라리가 메르세데스 같은 파워유닛을 가졌다면 2026 시즌 챔피언이 됐을 것이라고 주장했다. 메르세데스는 통산 9번째 컨스트럭터 타이틀을 차지했다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-11T19:33+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 17.5,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
+     "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-11T19:33+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴 \"엔진만\n좋았다면 *챔피언*\"",
+    "메르세데스 엔진이면\n페라리가 *챔피언*?",
+    "해밀턴의 시즌 결론,\n문제는 *파워유닛*"
+   ]
+  },
+  {
+   "id": "o6",
+   "tag": "",
+   "label": "",
+   "head": "바수르, 해밀턴 기여 평가 \"차를 설계하는 건 아냐\"",
+   "summary": "바수르가 2026 시즌을 돌아보며 해밀턴의 팀 내 기여를 높이 평가했다. 다만 해밀턴이 차를 설계하는 것처럼 말하지는 말아 달라며 선을 그었다.",
+   "kind": "news",
+   "people": [
+    "vasseur",
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-11T17:30+09:00",
+   "first_source": "PlanetF1",
+   "age_hours": 19.6,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "PlanetF1",
+     "title": "Lewis Hamilton breakthrough as Ferrari boss casts F1 2026 verdict",
+     "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-f1-2026-progress-fred-vasseur",
+     "published": "2026-12-11T17:30+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "Lewis Hamilton breakthrough as driver season ratings revealed – round-up",
+     "url": "https://www.planetf1.com/news/lewis-hamilton-breakthrough-f1-2026-driver-ratings",
+     "published": "2026-12-12T02:55+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 \"해밀턴이\n*설계*까지 하진 않아\"",
+    "해밀턴의 *반등*,\n바수르의 평가는?",
+    "바수르가 인정한\n해밀턴의 *영향력*"
+   ]
+  },
+  {
+   "id": "o7",
+   "tag": "",
+   "label": "",
+   "head": "해밀턴 \"수면 개선으로 몸이 2년 반 젊어졌다\"",
+   "summary": "다음 달 42세가 되는 해밀턴은 늘 약점이던 수면 습관을 개선한 뒤 신체 나이가 2년 반 젊어졌다고 밝혔다. 그는 이를 건강 관리의 핵심 변화로 꼽았다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-10T21:54+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 39.2,
+   "score": 0.81,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
+     "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-10T21:54+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴 \"몸 나이\n*2년 반* 젊어졌다\"",
+    "해밀턴 회춘 비결,\n정말 *수면* 때문?",
+    "42세 앞둔 해밀턴,\n*잠* 습관부터 고쳤다"
+   ]
+  },
+  {
+   "id": "o8",
+   "tag": "",
+   "label": "",
+   "head": "빌뇌브·파머 \"페라리 내부 주도권, 해밀턴 쪽으로\"",
+   "summary": "빌뇌브는 르끌레르가 해밀턴을 정치적으로 과소평가했고, 그 사이 해밀턴이 페라리 내부 서열을 가져갔다고 주장했다. 파머도 1년 전 르끌레르의 팀이었던 페라리의 힘의 균형이 크게 달라졌다며 르끌레르가 흐름을 되찾아야 한다고 짚었다.",
+   "kind": "rumor",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 5,
+   "first": "2026-12-09T09:47+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 75.3,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
+     "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-09T09:47+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Jacques Villeneuve identifies ‘telling’ moment in Lewis Hamilton-Charles Leclerc Ferrari political battle",
+     "url": "https://www.crash.net/f1/news/1112308/1/jacques-villeneuve-identifies-telling-moment-lewis-hamilton-charles-leclerc",
+     "published": "2026-12-10T19:33+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "F1 World Champion gives blunt verdict on Lewis Hamilton's Ferrari power play",
+     "url": "https://motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari",
+     "published": "2026-12-11T09:00+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Silent coup: Villeneuve says Hamilton outplayed Leclerc at Ferrari",
+     "url": "https://f1i.com/news/580182-silent-coup-villeneuve-says-hamilton-outplayed-leclerc-at-ferrari.html",
+     "published": "2026-12-11T19:26+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "F1 World Champion gives blunt verdict on Lewis Hamilton’s Ferrari power play",
+     "url": "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/",
+     "published": "2026-12-11T21:00+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Villeneuve: “Leclerc non ha dato il giusto peso a Hamilton sul piano politico”",
+     "url": "https://www.formulapassion.it/f1/f1-news/villeneuve-leclerc-non-ha-dato-giusto-peso-a-hamilton-sul-piano-politico",
+     "published": "2026-12-11T22:57+09:00"
+    }
+   ],
+   "titles": [
+    "빌뇌브 \"르끌레르,\n해밀턴을 *과소평가*\"",
+    "페라리 내부 *주도권*,\n해밀턴에게 넘어갔나",
+    "1년 만에 뒤바뀐\n페라리의 *권력 지형*"
+   ]
+  },
+  {
+   "id": "o9",
+   "tag": "",
+   "label": "",
+   "head": "해밀턴 \"아부다비에서 르끌레르와 깨끗한 레이스 보여줬다\"",
+   "summary": "시즌 중 여러 차례 충돌했던 해밀턴과 르끌레르가 시즌 최종전 아부다비에서 협력하는 모습을 보여 긍정적인 평가를 받았다. 해밀턴은 두 사람이 공정하게 레이스할 수 있음을 증명했다고 말했지만, 일부 전문가는 페라리가 더 강하게 교통정리를 했어야 한다고 지적했다.",
+   "kind": "news",
+   "people": [
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 4,
+   "first": "2026-12-08T19:10+09:00",
+   "first_source": "Crash.net",
+   "age_hours": 89.9,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "Crash.net",
+     "title": "Lewis Hamilton and Charles Leclerc praised for ‘playing nice’ after recent Ferrari clashes",
+     "url": "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari",
+     "published": "2026-12-08T19:10+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly",
+     "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-09T18:55+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+     "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-09T19:06+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement",
+     "url": "https://www.motorsportweek.com/2026/12/11/ex-f1-star-ferrari-opinion/",
+     "published": "2026-12-12T01:44+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴 \"르끌레르와\n*깨끗한* 레이스 가능\"",
+    "해밀턴·르끌레르,\n드디어 *휴전*인가",
+    "충돌 잦던 두 사람,\n아부다비선 *팀플레이*"
+   ]
+  },
+  {
+   "id": "o10",
+   "tag": "",
+   "label": "",
+   "head": "해밀턴, 머스크 '위선자' 비난에 \"계속 목소리 낼 것\"",
+   "summary": "일론 머스크가 아부다비에서 아동 기아 문제를 언급한 해밀턴을 '위선자'라고 비난했고, 해밀턴은 앞으로도 계속 목소리를 내겠다고 맞섰다. 머스크는 \"어디서 굶고 있냐\"며 공세를 이어갔다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 3,
+   "first": "2026-12-09T01:54+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 83.2,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+     "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-09T01:54+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Lewis Hamilton hits back after Elon Musk criticism: “I'm going to keep speaking up”",
+     "url": "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking",
+     "published": "2026-12-09T02:10+09:00"
+    },
+    {
+     "source": "Motorsport-Magazin",
+     "title": "Elon Musk nennt Hamilton einen Heuchler: Die bemerkenswerte Antwort des Formel-1-Champions",
+     "url": "https://www.motorsport-magazin.com/formel1/news-301623-on-musk-nennt-hamilton-einen-heuchler-die-bemerkenswerte-antwort-des-formel-1-champions/",
+     "published": "2026-12-09T23:50+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”",
+     "url": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-10T08:20+09:00"
+    }
+   ],
+   "titles": [
+    "해밀턴 \"앞으로도\n계속 *목소리* 낼 것\"",
+    "머스크 *위선자* 공격,\n해밀턴은 물러설까",
+    "머스크와 해밀턴,\n*아동 기아* 설전"
+   ]
+  },
+  {
+   "id": "o11",
+   "tag": "",
+   "label": "",
+   "head": "마르코, 해밀턴 '늙은이' 저격에 \"하자르는 내 아이\"",
+   "summary": "해밀턴이 하자르의 폴포지션 이후 \"그 늙은이를 치웠다\"며 마르코를 겨냥하자, 마르코가 \"하자르는 내 아이\"라며 맞받았다. 두 사람의 오랜 언론 설전이 다시 불붙었다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 3,
+   "first": "2026-12-09T01:45+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 83.3,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
+     "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-09T01:45+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "‘Old guy’ Marko hits back at Hamilton: ‘Hadjar is my kid’",
+     "url": "https://f1i.com/news/580133-old-guy-marko-hits-back-at-hamilton-hadjar-is-my-kid.html",
+     "published": "2026-12-10T00:24+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Helmut Marko fires back at Lewis Hamilton over brutal ‘old guy’ jibe",
+     "url": "https://www.crash.net/f1/news/1112306/1/helmut-marko-fires-back-lewis-hamilton-over-brutal-old-guy-jibe",
+     "published": "2026-12-10T18:31+09:00"
+    }
+   ],
+   "titles": [
+    "마르코, 해밀턴에\n\"하자르는 *내 아이*\"",
+    "해밀턴 vs 마르코,\n*설전* 어디까지 가나",
+    "'올드 가이' 저격에\n마르코 *정면 반격*"
+   ]
+  },
+  {
+   "id": "o12",
+   "tag": "",
+   "label": "",
+   "head": "아부다비 테스트, 해밀턴 파워유닛 문제로 발목",
+   "summary": "시즌 종료 후 열린 아부다비 타이어 테스트에서 레드불이 가장 빨랐고, 페라리는 파워유닛 문제를 겪었다. 해밀턴이 엔진 결함의 피해를 입었다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 3,
+   "first": "2026-12-08T23:20+09:00",
+   "first_source": "Motorsport-Magazin",
+   "age_hours": 85.8,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "Motorsport-Magazin",
+     "title": "Formel-1-Test in Abu Dhabi: Red-Bull-Bestzeit ohne Verstappen, Defekt-Misere bei Ferrari",
+     "url": "https://www.motorsport-magazin.com/formel1/news-301610-formel-1-test-in-abu-dhabi-red-bull-bestzeit-ohne-verstappen-defekt-misere-bei-ferrari/",
+     "published": "2026-12-08T23:20+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
+     "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-08T23:31+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+     "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-08T23:36+09:00"
+    },
+    {
+     "source": "Motorsport-Magazin",
+     "title": "Video: Verstappen & Alonso schwänzen F1-Test! - Mercedes-Hybrid als Fingerzeig für 2027?",
+     "url": "https://www.motorsport-magazin.com/formel1/video-14989-verstappen-alonso-schwaenzen-f1-test-mercedes-hybrid-als-fingerzeig-fuer-2027.html",
+     "published": "2026-12-09T03:30+09:00"
+    }
+   ],
+   "titles": [
+    "시즌 끝나도 계속,\n페라리 *엔진* 트러블",
+    "테스트에서도 *고장*,\n2027은 괜찮을까",
+    "해밀턴, 테스트까지\n*파워유닛*에 발목"
+   ]
+  },
+  {
+   "id": "o13",
+   "tag": "",
+   "label": "",
+   "head": "바수르 \"엔진보다 섀시 우선한 대가 치렀다\"",
+   "summary": "바수르가 시즌을 마친 뒤 2026 규정 대비 과정에서 파워유닛보다 섀시 개발을 우선한 결정이 대가를 치르게 했다고 인정했다. 차가 트랙에 나서기 훨씬 전에 내린 결정이 시즌 전체를 좌우했다는 분석이다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 2,
+   "first": "2026-12-08T19:53+09:00",
+   "first_source": "F1i",
+   "age_hours": 89.2,
+   "score": 0,
+   "excluded": "최초 보도가 오래됨",
+   "sources": [
+    {
+     "source": "F1i",
+     "title": "Vasseur: Ferrari ‘paid the price’ for putting chassis over engine in 2026",
+     "url": "https://f1i.com/news/580017-vasseur-ferrari-paid-the-price-for-putting-chassis-over-engine-in-2026.html",
+     "published": "2026-12-08T19:53+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+     "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-08T21:11+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 \"섀시 택한\n*대가*를 치렀다\"",
+    "엔진보다 섀시,\n페라리의 *패착*이었나",
+    "바수르의 시즌 결산,\n*엔진* 소홀의 대가"
+   ]
+  },
+  {
+   "id": "o14",
+   "tag": "",
+   "label": "",
+   "head": "해밀턴 아부다비 무전 공개, VSC로 14초 손해",
+   "summary": "아부다비 GP에서 방송되지 않은 해밀턴의 팀 무전이 공개되며 페라리의 전략 타이밍에 대한 불만이 드러났다. VSC 타이밍 탓에 14초를 잃은 해밀턴은 6위로 레이스를 마쳤다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-10T09:26+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 51.6,
+   "score": 0,
+   "excluded": "48시간 안 새 기사 없음",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
+     "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-10T09:26+09:00"
+    }
+   ],
+   "titles": [
+    "VSC로 *14초* 손해,\n해밀턴 결국 6위",
+    "페라리 *전략* 실수,\n해밀턴 속 터졌나",
+    "방송 안 된 무전,\n해밀턴의 *불만* 공개"
+   ]
+  }
+ ]
+}

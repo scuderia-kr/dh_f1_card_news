@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T09:11+09:00",
+ "title_max": 22,
+ "top": [
+  {
+   "id": "t1",
+   "tag": "1",
+   "label": "1위",
+   "head": "바수르, 퇴장 후 첫 작별 메시지 공개",
+   "summary": "바수르가 링크드인을 통해 페라리 직원과 팬, 파트너들에게 작별 인사를 전했습니다. 사임 발표 이후 그가 공개적으로 입장을 밝힌 것은 처음입니다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 6,
+   "first": "2026-12-17T19:30+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 13.7,
+   "score": 6.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Vasseur saluta la Ferrari: “Sincera gratitudine a tutti coloro che hanno fatto parte di questo percorso, auguro a tutti solo successo”",
+     "url": "https://www.formulapassion.it/f1/f1-news/vasseur-saluta-ferrari-auguro-solo-successo-gratitudine-privilegio",
+     "published": "2026-12-17T19:30+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "First Fred Vasseur reaction after Ferrari exit announcement",
+     "url": "https://www.planetf1.com/news/fred-vasseur-ferrari-quit-message",
+     "published": "2026-12-17T20:00+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
+     "url": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+     "published": "2026-12-17T21:30+09:00"
+    },
+    {
+     "source": "GPFans",
+     "title": "Fred Vasseur breaks silence for first time since shocking Ferrari F1 exit",
+     "url": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
+     "published": "2026-12-17T23:12+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Vasseur pens heartfelt message to Tifosi following Ferrari exit",
+     "url": "https://f1i.com/news/580393-vasseur-pens-heartfelt-message-to-tifosi-following-ferrari-exit.html",
+     "published": "2026-12-17T23:36+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "Fred Vasseur breaks silence on shock Ferrari F1 departure",
+     "url": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
+     "published": "2026-12-18T02:00+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "Fred Vasseur speaks out as Ferrari CEO addresses replacement reports – round-up",
+     "url": "https://www.planetf1.com/news/fred-vasseur-ferrari-ceo-replacement-reports",
+     "published": "2026-12-18T04:11+09:00"
+    }
+   ],
+   "titles": [
+    "바수르, 페라리에\n마지막 *작별* 인사",
+    "침묵 깬 바수르,\n티포시에 *감사*",
+    "바수르 \"모두에게\n*성공*만 바란다\""
+   ],
+   "photos": [
+    {
+     "fx": 0.5,
+     "fy": 0.4,
+     "zoom": 1,
+     "credit": "Crash.net 기사 이미지",
+     "about": "기사 대표 이미지",
+     "link": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+     "key": "https://www.crash.net/sites/default/files/2026-12/xpb_1459787_hires.jpg?width=3000",
+     "file": "p/t1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.53,
+     "fy": 0.85,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-21",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-quali-report",
+     "key": "261121_R21_LAS_VEGAS_DP_AV1_2831",
+     "file": "p/t1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.74,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-20",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-friday-report",
+     "key": "261120_R21_LAS_VEGAS_DP_VA1_0756",
+     "file": "p/t1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "tag": "2",
+   "label": "2위",
+   "head": "바수르 공백, 2027 신차 개발에 물음표",
+   "summary": "바수르의 갑작스러운 사임으로 페라리 2027 신차 개발에 대한 우려가 제기됐습니다. 상임 후임이 정해지지 않은 상황에서 설계 방향을 둘러싼 의문이 커지고 있습니다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-18T04:00+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 5.2,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+     "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-18T04:00+09:00"
+    }
+   ],
+   "titles": [
+    "수장 잃은 페라리,\n*2027 신차*는?",
+    "바수르 공백, 2027\n신차에 *불똥* 튀나",
+    "감독 없는 겨울,\n*SF-27*이 걱정"
+   ],
+   "photos": [
+    {
+     "fx": 0.39,
+     "fy": 0.27,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-08",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paulo-grand-prix-2026-sunday-report",
+     "key": "261108_R20_BRAZIL_DP_AV1_2653",
+     "file": "p/t2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.55,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-08",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paulo-grand-prix-2026-sunday-report",
+     "key": "261108_R20_BRAZIL_DP_FGO08149-1",
+     "file": "p/t2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.72,
+     "fy": 0.81,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-26",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-sunday-report",
+     "key": "261025_R18_USA_DP_EA018846",
+     "file": "p/t2c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "tag": "3",
+   "label": "3위",
+   "head": "클락슨 \"해밀턴, 알고리즘에서 의견 얻는 듯\"",
+   "summary": "제레미 클락슨이 아부다비 GP 주말 해밀턴의 부에 관한 발언을 비판했습니다. 머스크에 이어 또 한 명의 유명인이 해밀턴을 겨냥한 것입니다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-18T00:49+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 8.4,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
+     "url": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-18T00:49+09:00"
+    }
+   ],
+   "titles": [
+    "클락슨 \"해밀턴 의견\n*알고리즘*서 온 듯\"",
+    "부자 발언 후폭풍,\n해밀턴 향한 *저격*",
+    "머스크 이어 클락슨,\n해밀턴에 *쓴소리*"
+   ],
+   "photos": [
+    {
+     "fx": 0.55,
+     "fy": 0.37,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-08",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/sao-paulo-grand-prix-2026-sunday-report",
+     "key": "261108_R20_BRAZIL_DP_VA1_6533-1",
+     "file": "p/t3a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.68,
+     "fy": 0.42,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-02",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/mexico-city-grand-prix-2026-sunday-report",
+     "key": "261101_R19_MEXICO_DP_FGOO5600",
+     "file": "p/t3b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.54,
+     "fy": 0.42,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-02",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/mexico-city-grand-prix-2026-sunday-report",
+     "key": "261101_R19_MEXICO_DP_VA1_5783-1",
+     "file": "p/t3c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "rumors": [
+  {
+   "id": "r1",
+   "tag": "R1",
+   "label": "찌라시 1",
+   "head": "트랙 엔지니어링 수장 토니날리, 페라리 떠날 듯",
+   "summary": "이탈리아 매체 오토레이서는 약 10년간 트랙 엔지니어링을 이끈 토니날리가 자리를 떠날 것이라고 보도했습니다. 최근 드라이버들과 여러 차례 충돌했으며 공식 발표는 새 감독 선임 이후가 될 수 있다는 내용입니다.",
+   "kind": "rumor",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 4,
+   "first": "2026-12-17T21:58+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 11.2,
+   "score": 4.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+     "url": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T21:58+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "Ferrari chief reportedly set to leave after Fred Vasseur exit",
+     "url": "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur",
+     "published": "2026-12-18T00:43+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "Ferrari braced for further key exit amid Fred Vasseur departure",
+     "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+     "published": "2026-12-18T03:30+09:00"
+    },
+    {
+     "source": "AutoRacer.it",
+     "title": "Ferrari, Togninalli verso l'addio alla guida degli ingegneri di pista",
+     "url": "https://autoracer.it/ferrari-togninalli-verso-addio-alla-guida-degli-ingegneri-di-pista/",
+     "published": "2026-12-18T09:11+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 이어\n*토니날리*도 떠나나",
+    "현장 엔지니어 수장,\n*이탈* 임박 보도",
+    "드라이버와 잦은 충돌,\n*토니날리* 퇴장?"
+   ],
+   "photos": [
+    {
+     "fx": 0.43,
+     "fy": 0.47,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-23",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/united-states-grand-prix-2026-friday-report",
+     "key": "261023_R18_USA_AC_CAT4703",
+     "file": "p/r1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.48,
+     "fy": 0.5,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-11",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-race-report",
+     "key": "261011_R17_SINGAPORE_DP_AV1_7807",
+     "file": "p/r1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.45,
+     "fy": 0.5,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-10",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-saturday-report",
+     "key": "261010_R17_SINGAPORE_DP_VA1_7242",
+     "file": "p/r1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "tag": "R2",
+   "label": "찌라시 2",
+   "head": "호너 페라리행 논쟁…슬레이터·사프나워 엇갈린 시선",
+   "summary": "슬레이터는 페라리가 호너를 검토하지 않으면 어리석은 일이라고 말했습니다. 반면 사프나워는 호너의 페라리행에 두 가지 큰 걸림돌이 있다고 지적했습니다.",
+   "kind": "rumor",
+   "people": [],
+   "mentions": 4,
+   "first": "2026-12-17T19:35+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 13.6,
+   "score": 4.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
+     "url": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T19:35+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+     "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T22:00+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "How Christian Horner could be the longtime saviour for Ferrari – and why Ferrari will ignore him",
+     "url": "https://www.motorsportweek.com/2026/12/17/how-christian-horner-could-be-the-saviour-for-ferrari/",
+     "published": "2026-12-17T22:30+09:00"
+    },
+    {
+     "source": "GPFans",
+     "title": "Christian Horner return shock as Ferrari boss issues demand - F1 News Today",
+     "url": "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/",
+     "published": "2026-12-17T23:56+09:00"
+    },
+    {
+     "source": "Motorsport-Magazin",
+     "title": "Video: Ferrari 2027 titelfähig? Boss: Definitiv! - Hat Horner zu wenig Demut?",
+     "url": "https://www.motorsport-magazin.com/formel1/video-15002-ferrari-2027-titelfaehig-boss-definitiv-hat-horner-zu-wenig-demut.html",
+     "published": "2026-12-18T01:45+09:00"
+    }
+   ],
+   "titles": [
+    "슬레이터 \"호너 검토\n안 하면 *어리석다*\"",
+    "호너의 페라리행,\n*두 가지* 걸림돌",
+    "호너는 페라리의\n*구원자* 될 수 있나"
+   ],
+   "photos": [
+    {
+     "fx": 0.35,
+     "fy": 0.45,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-10",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-saturday-report",
+     "key": "261010_R17_SINGAPORE_DP_VA1_7852",
+     "file": "p/r2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.38,
+     "fy": 0.47,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-10",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-saturday-report",
+     "key": "261010_R17_SINGAPORE_DP_VA1_7861",
+     "file": "p/r2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.46,
+     "fy": 0.66,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-10-10",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/singapore-grand-prix-2026-saturday-report",
+     "key": "261010_R17_SINGAPORE_DP_VA1_8621-1",
+     "file": "p/r2c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "id": "o1",
+   "tag": "",
+   "label": "",
+   "head": "리볼라, 페라리 제안 받고 일요일 엘칸과 회동설",
+   "summary": "아프릴리아 CEO 리볼라가 일요일 엘칸과 만나 팀 감독직을 논의할 것이라는 보도가 나왔습니다. 오토레이서는 리볼라가 제안을 받았지만 수락 전 자율권 보장을 원한다고 전했습니다.",
+   "kind": "rumor",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 3,
+   "first": "2026-12-18T01:55+09:00",
+   "first_source": "Crash.net",
+   "age_hours": 7.3,
+   "score": 3.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Crash.net",
+     "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
+     "url": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
+     "published": "2026-12-18T01:55+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Rivola, Horner o mister X: a voi la scelta",
+     "url": "https://www.formulapassion.it/f1/f1-news/ferrari-rivola-horner-o-mister-x-a-voi-la-scelta-elkann-vigna",
+     "published": "2026-12-18T02:52+09:00"
+    },
+    {
+     "source": "AutoRacer.it",
+     "title": "Ferrari, Rivola ha ricevuto l'offerta: ecco cosa manca per il sì",
+     "url": "https://autoracer.it/ferrari-rivola-ha-ricevuto-lofferta-ecco-cosa-manca-per-il-si/",
+     "published": "2026-12-18T09:11+09:00"
+    }
+   ],
+   "titles": [
+    "리볼라, 일요일\n*엘칸*과 담판",
+    "제안 받은 리볼라,\n관건은 *자율권*",
+    "바수르 후임은\n결국 *리볼라*?"
+   ]
+  },
+  {
+   "id": "o2",
+   "tag": "",
+   "label": "",
+   "head": "쿨사드, 페라리 새 감독 깜짝 후보로 슈타이너 거론",
+   "summary": "쿨사드가 바수르 후임 후보로 귄터 슈타이너라는 의외의 이름을 꺼냈습니다. 예스맨이 아닌 인물이 필요하다는 이유입니다.",
+   "kind": "rumor",
+   "people": [],
+   "mentions": 2,
+   "first": "2026-12-16T18:21+09:00",
+   "first_source": "F1i",
+   "age_hours": 38.8,
+   "score": 1.63,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1i",
+     "title": "Coulthard picks wildcard candidiate for Ferrari’s vacant seat",
+     "url": "https://f1i.com/news/580338-coulthard-picks-wildcard-candidiate-for-ferraris-vacant-seat.html",
+     "published": "2026-12-16T18:21+09:00"
+    },
+    {
+     "source": "Motorsport-Magazin",
+     "title": "Kein Ja-Sager: Warum Ex-F1-Pilot David Coulthard Günther Steiner als Ferrari-Boss ins Spiel bringt",
+     "url": "https://www.motorsport-magazin.com/formel1/news-301674-kein-ja-sager-warum-ex-f1-pilot-david-coulthard-guenther-steiner-als-ferrari-boss-ins-spiel-bringt/",
+     "published": "2026-12-16T22:00+09:00"
+    }
+   ],
+   "titles": [
+    "쿨사드 깜짝 카드,\n페라리 감독 *슈타이너*",
+    "페라리 새 감독,\n*슈타이너* 어떨까",
+    "예스맨 아닌 리더,\n쿨사드는 *슈타이너*"
+   ]
+  },
+  {
+   "id": "o3",
+   "tag": "",
+   "label": "",
+   "head": "허버트 \"르끌레르·해밀턴 중 한 명은 떠나야\"",
+   "summary": "허버트는 르끌레르와 해밀턴의 관계가 이미 금이 갔다고 진단했습니다. 바수르 사임은 본질이 아니며 유일한 해법은 둘 중 한 명이 페라리를 떠나는 것이라고 주장했습니다.",
+   "kind": "rumor",
+   "people": [
+    "leclerc",
+    "hamilton",
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T21:30+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 11.7,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Hamilton-Leclerc, Herbert: “Rapporto ormai incrinato, l’unica soluzione è che uno dei due lasci la Ferrari”",
+     "url": "https://www.formulapassion.it/f1/f1-news/herbert-unica-soluzione-ferrari-uno-tra-hamilton-leclerc-vada-via-rapporto-incrinato-dimissioni-vasseur",
+     "published": "2026-12-17T21:30+09:00"
+    }
+   ],
+   "titles": [
+    "허버트 \"둘 중 하나는\n페라리 *떠나야*\"",
+    "르끌레르·해밀턴,\n이미 *금 갔다*?",
+    "바수르 퇴장은\n*본질*이 아니다?"
+   ]
+  },
+  {
+   "id": "o4",
+   "tag": "",
+   "label": "",
+   "head": "엘칸, 바수르 퇴장 발표 자리에서 직원들에 강한 경고",
+   "summary": "바수르 사임 확정 몇 시간 전 엘칸이 바수르와 함께 직원들 앞에 섰습니다. 이 자리에서 엘칸은 고위 직원들에게 강한 경고성 메시지를 전한 것으로 알려졌습니다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T20:02+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 13.2,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+     "url": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T20:02+09:00"
+    }
+   ],
+   "titles": [
+    "엘칸, 직원들 앞에서\n*강력 경고* 날렸다",
+    "바수르 퇴장 발표장,\n엘칸이 남긴 *경고*",
+    "엘칸의 경고,\n페라리에 *쇄신* 신호?"
+   ]
+  },
+  {
+   "id": "o5",
+   "tag": "",
+   "label": "",
+   "head": "오토스포츠 2026 톱50, 르끌레르 10위",
+   "summary": "오토스포츠가 선정한 2026 톱50에서 르끌레르가 10위에 올랐습니다. 새 규정 차에서 해밀턴이 더 잘 적응한 반면 르끌레르는 초반 브레이킹에 고전했다는 평가입니다.",
+   "kind": "news",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T17:15+09:00",
+   "first_source": "Autosport",
+   "age_hours": 15.9,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Autosport",
+     "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
+     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-17T17:15+09:00"
+    }
+   ],
+   "titles": [
+    "오토스포츠 톱50,\n르끌레르 *10위*",
+    "2026 르끌레르,\n해밀턴에 *역전* 허용",
+    "르끌레르의 2026,\n발목 잡은 *브레이킹*"
+   ]
+  },
+  {
+   "id": "o6",
+   "tag": "",
+   "label": "",
+   "head": "버튼 \"내가 알던 해밀턴이 아니다\"…정치력 주목",
+   "summary": "맥라렌 시절 팀 동료였던 버튼이 해밀턴의 달라진 모습을 설명했습니다. 해밀턴이 페라리를 자기 편으로 만들려 한다는 시각과 맞물려 화제가 됐습니다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T16:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 17.2,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Il potere politico di Hamilton in Ferrari, Button: “Non è il Lewis che conoscevo”",
+     "url": "https://www.formulapassion.it/f1/f1-news/potere-politico-di-hamilton-in-ferrari-button-non-lewis-che-conoscevo",
+     "published": "2026-12-17T16:00+09:00"
+    }
+   ],
+   "titles": [
+    "버튼 \"내가 알던\n해밀턴이 *아니다*\"",
+    "페라리 장악 나선\n해밀턴의 *정치력*",
+    "해밀턴, 페라리를\n*자기 편*으로 만드나"
+   ]
+  },
+  {
+   "id": "o7",
+   "tag": "",
+   "label": "",
+   "head": "\"바수르·르끌레르 관계, 해밀턴 불편하게 했다\"",
+   "summary": "이탈리아 기자 피노 알리에비가 바수르와 르끌레르의 관계가 해밀턴을 불편하게 했다고 주장했습니다. 드라이버 관리 방식이 해밀턴을 영입한 리더 역할과 얽혀 있었다는 설명입니다.",
+   "kind": "rumor",
+   "people": [
+    "leclerc",
+    "hamilton",
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T16:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 17.2,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Ferrari: il rapporto tra Vasseur e Leclerc metteva a disagio Hamilton",
+     "url": "https://www.formulapassion.it/f1/f1-news/ferrari-il-rapporto-tra-vasseur-e-leclerc-metteva-a-disagio-hamilton",
+     "published": "2026-12-17T16:00+09:00"
+    }
+   ],
+   "titles": [
+    "바수르·르끌레르 관계,\n해밀턴은 *불편*했다",
+    "해밀턴의 불편함,\n원인은 *르끌레르*?",
+    "리더로 온 해밀턴,\n*프로토콜*에 막혔나"
+   ]
+  }
+ ]
+}

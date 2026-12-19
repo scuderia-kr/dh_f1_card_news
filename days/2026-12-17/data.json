@@ -1,0 +1,805 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T10:42+09:00",
+ "title_max": 22,
+ "top": [
+  {
+   "id": "t1",
+   "tag": "1",
+   "label": "1위",
+   "head": "비냐 \"새 감독엔 큰 이름보다 리더십\"",
+   "summary": "비냐 CEO는 크리스마스 미디어 오찬에서 차기 팀 감독에게 필요한 건 유명세가 아닌 리더십이라고 밝혔다. 호너 등 후보 이름에 대해서는 언급을 피했다.",
+   "kind": "news",
+   "people": [],
+   "mentions": 5,
+   "first": "2026-12-17T02:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 8.7,
+   "score": 5.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Ferrari: l’identikit del Team Principal secondo Vigna",
+     "url": "https://www.formulapassion.it/f1/f1-commento/ferrari-identikit-team-principal-secondo-vigna",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Vigna: “Dal nuovo team principal voglio leadership. Horner? Non commento nomi”",
+     "url": "https://www.formulapassion.it/f1/f1-news/vigna-dal-nuovo-team-principal-voglio-leadership-horner-ferrari-non-commento-nomi",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+     "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-17T02:03+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+     "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T02:07+09:00"
+    },
+    {
+     "source": "The Race",
+     "title": "What we learned from Ferrari's first post-Vasseur event",
+     "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/",
+     "published": "2026-12-17T02:07+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Vigna lays down the law: 'Ferrari needs leadership, not big names'",
+     "url": "https://f1i.com/news/580372-vigna-lays-down-the-law-ferrari-needs-leadership-not-big-names.html",
+     "published": "2026-12-17T03:36+09:00"
+    }
+   ],
+   "titles": [
+    "비냐 \"큰 이름 아닌\n*리더십* 필요해\"",
+    "차기 감독 조건은\n*규율·겸손·단결*",
+    "호너 이름엔 침묵,\n비냐의 *선택*은"
+   ],
+   "photos": [
+    {
+     "fx": 0.44,
+     "fy": 0.81,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "key": "261205_R23_ABUDHABI_DP_EA027841",
+     "file": "p/t1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.79,
+     "fy": 0.66,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "key": "261205_R23_ABUDHABI_DP_FGOO7905",
+     "file": "p/t1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.52,
+     "fy": 0.74,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FB0_7844634-2",
+     "file": "p/t1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "tag": "2",
+   "label": "2위",
+   "head": "페라리 2027 신차 이름 SF-27, 2월 17일 공개",
+   "summary": "비냐 CEO가 2027 신차 이름을 SF-27로 확정하고 2월 17일 마라넬로에서 공개한다고 밝혔다. 같은 날 피오라노에서 셰이크다운도 진행된다.",
+   "kind": "news",
+   "people": [],
+   "mentions": 4,
+   "first": "2026-12-17T01:59+09:00",
+   "first_source": "Formu1a.uno",
+   "age_hours": 8.7,
+   "score": 4.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Formu1a.uno",
+     "title": "Ferrari SF-27: lo shakedown il 17 Febbraio a Fiorano",
+     "url": "https://autoracer.it/ferrari-sf-27-shakedown-febbraio-f1-2027/",
+     "published": "2026-12-17T01:59+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Ufficiale, la nuova Ferrari si chiamerà SF-27. Presentazione e shakedown il 17 febbraio",
+     "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-presentazione-ferrari-2027-sf-27-shakedown-17-febbraio-vigna",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "Autosport",
+     "title": "Ferrari reveals name and launch date for 2027 F1 car",
+     "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "Motorsport.com",
+     "title": "Ferrari reveals name and launch date for 2027 F1 car",
+     "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T02:01+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Ferrari: la macchina c’è, il team principal ancora no",
+     "url": "https://www.formulapassion.it/video/video-f1/ferrari-la-macchina-ce-il-team-principal-ancora-no-identikit-vigna",
+     "published": "2026-12-17T02:28+09:00"
+    }
+   ],
+   "titles": [
+    "페라리 2027 신차,\n이름은 *SF-27*",
+    "비냐가 밝힌 신차\n공개일 *2월 17일*",
+    "SF-27 2월 17일\n*피오라노* 첫 주행"
+   ],
+   "photos": [
+    {
+     "fx": 0.55,
+     "fy": 0.66,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FB0_8099729",
+     "file": "p/t2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.52,
+     "fy": 0.67,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FB0_9522807",
+     "file": "p/t2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.6,
+     "fy": 0.53,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FB9_1895645",
+     "file": "p/t2c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "tag": "3",
+   "label": "3위",
+   "head": "비냐, 바수르 퇴장 경위 처음 설명",
+   "summary": "비냐 CEO가 바수르 사임의 배경을 처음으로 자세히 설명했다. 페라리는 감독 교체 계획이 없었고 바수르가 떠나기로 선택했으며 그 결정을 존중한다고 밝혔다.",
+   "kind": "news",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 3,
+   "first": "2026-12-17T02:24+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 8.3,
+   "score": 3.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+     "url": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-17T02:24+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Ferrari boss breaks silence on Vasseur’s shock departure",
+     "url": "https://f1i.com/news/580367-vigna-breaks-silence-on-vasseurs-shock-ferrari-departure.html",
+     "published": "2026-12-17T02:52+09:00"
+    },
+    {
+     "source": "Formu1a.uno",
+     "title": "Ferrari dopo Vasseur: cosa cerca Vigna nel nuovo team principal",
+     "url": "https://autoracer.it/ferrari-dopo-vasseur-cosa-cerca-vigna-nel-nuovo-team-principal/",
+     "published": "2026-12-17T04:38+09:00"
+    }
+   ],
+   "titles": [
+    "비냐 침묵 깨다,\n바수르 *퇴장 전말*",
+    "비냐 \"바수르의\n결정 *존중*한다\"",
+    "바수르는 왜 떠났나,\n비냐가 *직접* 답했다"
+   ],
+   "photos": [
+    {
+     "fx": 0.48,
+     "fy": 0.71,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FGO06630970",
+     "file": "p/t3a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.74,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FGO06694974",
+     "file": "p/t3b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.5,
+     "fy": 0.62,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-28",
+     "about": "머신",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/qatar-grand-prix-2026-saturday-report",
+     "key": "261128_R22_QATAR_DP_AV1_5215",
+     "file": "p/t3c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "rumors": [
+  {
+   "id": "r1",
+   "tag": "R1",
+   "label": "찌라시 1",
+   "head": "랄프 \"해밀턴, 호너를 차기 감독으로 선호\"",
+   "summary": "랄프 슈마허가 호너가 해밀턴이 원하는 페라리 차기 감독 후보라고 주장했다. 해밀턴이 호너와 연락 중이라는 보도까지 나오며 소문이 과열되고 있다.",
+   "kind": "rumor",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 6,
+   "first": "2026-12-16T21:00+09:00",
+   "first_source": "F1 Oversteer",
+   "age_hours": 13.7,
+   "score": 6.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1 Oversteer",
+     "title": "Ralf Schumacher claims Christian Horner is Lewis Hamilton’s ‘preferred candidate’ to join Ferrari",
+     "url": "https://www.f1oversteer.com/news/ralf-schumacher-claims-christian-horner-is-lewis-hamiltons-preferred-candidate-to-join-ferrari/",
+     "published": "2026-12-16T21:00+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "Lewis Hamilton ‘in contact’ with Christian Horner as Ferrari rumour mill in overdrive",
+     "url": "https://www.planetf1.com/news/lewis-hamilton-christian-horner-contact-ferrari-ralf-schumacher",
+     "published": "2026-12-17T00:09+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Secret calls? Schumacher reveals Hamilton's top pick to lead Ferrari",
+     "url": "https://f1i.com/news/580356-secret-calls-schumacher-reveals-hamilton-top-pick-to-lead-ferrari.html",
+     "published": "2026-12-17T00:34+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
+     "url": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+     "published": "2026-12-17T01:19+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "Ex-F1 star makes bombshell Lewis Hamilton claim amid Christian Horner Ferrari rumours",
+     "url": "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "GPFans",
+     "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
+     "url": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
+     "published": "2026-12-17T04:58+09:00"
+    }
+   ],
+   "titles": [
+    "랄프 \"해밀턴,\n*호너* 선호한다\"",
+    "해밀턴과 호너,\n*비밀 연락* 중?",
+    "해밀턴 *호너 지지설*에\n페라리 소문 과열"
+   ],
+   "photos": [
+    {
+     "fx": 0.5,
+     "fy": 0.58,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-28",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/qatar-grand-prix-2026-saturday-report",
+     "key": "261128_R22_QATAR_DP_FGOO1572",
+     "file": "p/r1a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.45,
+     "fy": 0.35,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-21",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-quali-report",
+     "key": "261121_R21_LAS_VEGAS_DP_AV5_5415",
+     "file": "p/r1b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.55,
+     "fy": 0.36,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-11-20",
+     "about": "해밀턴",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/las-vegas-grand-prix-2026-friday-report",
+     "key": "261120_R21_LAS_VEGAS_DP_AV1_1757",
+     "file": "p/r1c.jpg",
+     "upscaled": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "tag": "R2",
+   "label": "찌라시 2",
+   "head": "빌뇌브·슬레이터 \"두 드라이버 충돌이 바수르 퇴장 원인\"",
+   "summary": "빌뇌브는 바수르가 해밀턴과 르끌레르의 갈등을 다룰 권한이 없었다며 두 드라이버를 강하게 비판했다. 스카이스포츠 슬레이터 기자도 두 선수의 잦은 트랙 위 충돌이 사임에 영향을 줬다고 전했다.",
+   "kind": "rumor",
+   "people": [
+    "vasseur",
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 5,
+   "first": "2026-12-16T09:40+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 25.0,
+   "score": 4.94,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+     "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-16T09:40+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Lewis Hamilton and Charles Leclerc ‘chaos’ led to Fred Vasseur’s Ferrari exit, claims Jacques Villeneuve",
+     "url": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
+     "published": "2026-12-16T20:30+09:00"
+    },
+    {
+     "source": "F1i",
+     "title": "Villeneuve tears into Hamilton and Leclerc after Vasseur exit",
+     "url": "https://f1i.com/news/580353-villeneuve-tears-into-hamilton-and-leclerc-after-vasseur-exit.html",
+     "published": "2026-12-16T23:07+09:00"
+    },
+    {
+     "source": "GPFans",
+     "title": "Hamilton and Leclerc slammed for 'unforgivable' actions in wake of Vasseur's shock Ferrari exit",
+     "url": "https://www.gpfans.com/en/f1-news/1094338/f1-lewis-hamilton-charles-leclerc-unacceptable-ferrari-fred-vasseur/",
+     "published": "2026-12-17T02:45+09:00"
+    },
+    {
+     "source": "Yahoo Sports (citing Sky Sports' Craig Slater)",
+     "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
+     "url": "https://sports.yahoo.com/f1/articles/lewis-hamilton-charles-leclerc-clashes-162229041.html",
+     "published": "2026-12-17T10:42+09:00"
+    }
+   ],
+   "titles": [
+    "빌뇌브 \"바수르엔\n*권한*이 없었다\"",
+    "바수르 퇴장 배경에\n두 드라이버 *충돌*?",
+    "해밀턴·르끌레르,\n바수르 퇴장 *책임론*"
+   ],
+   "photos": [
+    {
+     "fx": 0.48,
+     "fy": 0.83,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "key": "261205_R23_ABUDHABI_DP_EA029535",
+     "file": "p/r2a.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.43,
+     "fy": 0.49,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-05",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-saturday-report",
+     "key": "261205_R23_ABUDHABI_DP_XB5_2010",
+     "file": "p/r2b.jpg",
+     "upscaled": false
+    },
+    {
+     "fx": 0.52,
+     "fy": 0.66,
+     "zoom": 1,
+     "credit": "Scuderia Ferrari 공식 · 2026-12-04",
+     "about": "르끌레르",
+     "link": "https://www.ferrari.com/en-EN/formula1/articles/abu-dhabi-grand-prix-2026-friday-report",
+     "key": "261204_R23_ABUDHABI_DP_FB0_8094-2",
+     "file": "p/r2c.jpg",
+     "upscaled": false
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "id": "o1",
+   "tag": "",
+   "label": "",
+   "head": "브런들 \"해밀턴, 2028 옵션 본인이 쥐고 있다\"",
+   "summary": "브런들은 해밀턴의 페라리 계약이 2027년까지이며 2028년 연장 옵션은 해밀턴만 행사할 수 있다고 주장했다. 바수르가 떠나도 해밀턴이 자신의 거취를 쥐고 있다는 설명이다.",
+   "kind": "rumor",
+   "people": [
+    "hamilton",
+    "vasseur"
+   ],
+   "mentions": 3,
+   "first": "2026-12-16T09:30+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 25.2,
+   "score": 2.95,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+     "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-16T09:30+09:00"
+    },
+    {
+     "source": "Crash.net",
+     "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
+     "url": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
+     "published": "2026-12-16T18:49+09:00"
+    },
+    {
+     "source": "Sky Sports",
+     "title": "Fred Vasseur: Lewis Hamilton and Charles Leclerc will be 'shocked' by Ferrari team principal's sudden exit, says Martin Brundle",
+     "url": "https://www.skysports.com/f1/news/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+     "published": "2026-12-17T10:42+09:00"
+    }
+   ],
+   "titles": [
+    "브런들 \"해밀턴 미래\n*본인 손*에 달렸다\"",
+    "해밀턴의 *2028년*,\n결정권은 본인에게?",
+    "바수르 가도 해밀턴,\n*계약 주도권* 그대로"
+   ]
+  },
+  {
+   "id": "o2",
+   "tag": "",
+   "label": "",
+   "head": "비냐 \"르끌레르·해밀턴과 대화…팀이 먼저\"",
+   "summary": "비냐 CEO는 이미 르끌레르, 해밀턴과 이야기를 나눴다고 밝혔다. 드라이버도 팀의 일부이며 이기려면 팀 전체가 작동해야 한다고 강조했다.",
+   "kind": "news",
+   "people": [
+    "leclerc",
+    "hamilton"
+   ],
+   "mentions": 2,
+   "first": "2026-12-17T02:00+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 8.7,
+   "score": 2.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Vigna: “Ho parlato a Leclerc e Hamilton. Ma i piloti sono parte del team, per vincere tutta la squadra deve funzionare”",
+     "url": "https://www.formulapassion.it/f1/f1-news/ferrari-leclerc-hamilton-vigna-piloti-parte-del-team-per-vincere-tutta-la-squadra-deve-funzionare",
+     "published": "2026-12-17T02:00+09:00"
+    },
+    {
+     "source": "Formu1a.uno",
+     "title": "Ferrari, Vigna: «Ho parlato già con i piloti». Su Hamilton, il lavoro di squadra viene prima del singolo",
+     "url": "https://autoracer.it/ferrari-vigna-ho-parlato-gia-con-i-piloti-su-hamilton-il-lavoro-di-squadra-viene-prima-del-singolo/",
+     "published": "2026-12-17T02:30+09:00"
+    }
+   ],
+   "titles": [
+    "비냐 \"두 드라이버와\n이미 *대화*했다\"",
+    "개인보다 *팀*이 먼저,\n비냐의 선수 관리",
+    "르끌레르·해밀턴,\n비냐가 *고삐* 쥘까"
+   ]
+  },
+  {
+   "id": "o3",
+   "tag": "",
+   "label": "",
+   "head": "리볼라 \"페라리는 안팎 압박 커\"…몬테제몰로 일화도",
+   "summary": "유력 후보 리볼라가 팟캐스트에서 페라리에는 내외부 압박이 크고 외국인 기술자를 데려오기 어렵다고 말했다. 과거 알론소를 감쌌다가 몬테제몰로에게 혼난 일화도 공개했다.",
+   "kind": "news",
+   "people": [],
+   "mentions": 2,
+   "first": "2026-12-16T22:26+09:00",
+   "first_source": "FormulaPassion",
+   "age_hours": 12.3,
+   "score": 2.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "FormulaPassion",
+     "title": "Rivola: “In Ferrari c’è tanta pressione interna ed esterna. Difficile portare tecnici stranieri”",
+     "url": "https://www.formulapassion.it/f1/f1-news/rivola-in-ferrari-ce-tanta-pressione-interna-ed-esterna-difficile-portare-tecnici-stranieri",
+     "published": "2026-12-16T22:26+09:00"
+    },
+    {
+     "source": "FormulaPassion",
+     "title": "Rivola: “Montezemolo mi fece uno shampoo perché difendevo Alonso dopo un mondiale perso”",
+     "url": "https://www.formulapassion.it/f1/f1-news/rivola-montezemolo-mi-fece-uno-shampoo-perche-difendevo-alonso-dopo-un-mondiale-perso",
+     "published": "2026-12-16T23:00+09:00"
+    },
+    {
+     "source": "F1 Oversteer",
+     "title": "Massimo Rivola agrees with Christian Horner about the ‘immense’ problem Ferrari team principals face",
+     "url": "https://www.f1oversteer.com/news/massimo-rivola-agrees-with-christian-horner-about-the-immense-problem-ferrari-team-principals-face/",
+     "published": "2026-12-17T01:30+09:00"
+    }
+   ],
+   "titles": [
+    "리볼라 \"페라리엔\n안팎 *압박* 많다\"",
+    "리볼라, 알론소 감쌌다\n*몬테제몰로*에 혼쭐",
+    "감독 자리의 *무게*,\n리볼라도 호너와 공감"
+   ]
+  },
+  {
+   "id": "o4",
+   "tag": "",
+   "label": "",
+   "head": "찬독, 바수르 후임 1순위로 리볼라 지목",
+   "summary": "찬독은 모토GP 아프릴리아의 리볼라를 바수르 후임 가장 유력한 인물로 꼽았다. 그는 알론소에게 들은 리볼라와의 협업 경험도 전했다.",
+   "kind": "news",
+   "people": [],
+   "mentions": 2,
+   "first": "2026-12-16T21:53+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 12.8,
+   "score": 2.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
+     "url": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-16T21:53+09:00"
+    },
+    {
+     "source": "F1 Oversteer",
+     "title": "Karun Chandhok reveals what Fernando Alonso told him about working with Ferrari candidate Massimo Rivola",
+     "url": "https://www.f1oversteer.com/news/karun-chandhok-reveals-what-fernando-alonso-told-him-about-working-with-ferrari-candidate-massimo-rivola/",
+     "published": "2026-12-17T04:00+09:00"
+    }
+   ],
+   "titles": [
+    "찬독이 꼽은 후임,\n모토GP의 *리볼라*",
+    "알론소가 본 리볼라,\n*페라리 감독* 감인가",
+    "찬독 \"리볼라가\n*1순위* 후보\""
+   ]
+  },
+  {
+   "id": "o5",
+   "tag": "",
+   "label": "",
+   "head": "에클레스톤, 호너를 페라리 감독 적임자로 지지",
+   "summary": "에클레스톤이 호너를 페라리 차기 팀 감독으로 밀며 그를 잘 활용하는 방법까지 조언했다. 호너의 페라리행 가능성을 두고 소문이 커지고 있다.",
+   "kind": "rumor",
+   "people": [],
+   "mentions": 2,
+   "first": "2026-12-16T19:21+09:00",
+   "first_source": "PlanetF1",
+   "age_hours": 15.3,
+   "score": 2.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "PlanetF1",
+     "title": "Bernie Ecclestone backs Christian Horner to Ferrari as leading candidate emerges",
+     "url": "https://www.planetf1.com/news/bernie-ecclestone-christian-horner-ferrari",
+     "published": "2026-12-16T19:21+09:00"
+    },
+    {
+     "source": "Motorsport Week",
+     "title": "Christian Horner receives Ferrari job backing by ex-F1 supremo",
+     "url": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
+     "published": "2026-12-16T23:00+09:00"
+    },
+    {
+     "source": "PlanetF1",
+     "title": "Horner receives Ecclestone Ferrari backing as first F1 2027 launch revealed – round-up",
+     "url": "https://www.planetf1.com/news/christian-horner-ferrari-backing-f1-2027-launch",
+     "published": "2026-12-17T03:05+09:00"
+    }
+   ],
+   "titles": [
+    "에클레스톤의 선택,\n페라리엔 *호너*",
+    "에클레스톤 지지 업고\n호너, *페라리* 갈까",
+    "호너 *페라리행*,\n에클레스톤도 힘 실어"
+   ]
+  },
+  {
+   "id": "o6",
+   "tag": "",
+   "label": "",
+   "head": "바수르 마라넬로 마지막 날, 두 드라이버 배웅",
+   "summary": "사임 발표 다음 날 바수르가 마라넬로에서 마지막 하루를 보냈고, 시뮬레이터 작업차 공장에 있던 해밀턴과 르끌레르가 그를 배웅했다. 페라리 내부 소식통은 사임 발표가 많은 직원에게 뜻밖이었다고 전했다.",
+   "kind": "news",
+   "people": [
+    "vasseur",
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 2,
+   "first": "2026-12-16T04:06+09:00",
+   "first_source": "Formu1a.uno",
+   "age_hours": 30.6,
+   "score": 1.84,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Formu1a.uno",
+     "title": "Ferrari, ultimo giorno per Vasseur a Maranello. Hamilton e Leclerc lo salutano",
+     "url": "https://autoracer.it/ferrari-ultimo-giorno-per-vasseur-a-maranello-hamilton-e-leclerc-lo-salutano/",
+     "published": "2026-12-16T04:06+09:00"
+    },
+    {
+     "source": "F1 Oversteer",
+     "title": "Ferrari sources reveal the ‘mood’ at Maranello when Fred Vasseur’s resignation was announced",
+     "url": "https://www.f1oversteer.com/news/ferrari-sources-reveal-the-mood-at-maranello-when-fred-vasseurs-resignation-was-announced/",
+     "published": "2026-12-16T22:00+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 *마지막 날*,\n해밀턴·르끌레르 배웅",
+    "떠나는 바수르,\n마라넬로는 *충격*?",
+    "바수르 마지막 출근,\n공장엔 두 *드라이버*"
+   ]
+  },
+  {
+   "id": "o7",
+   "tag": "",
+   "label": "",
+   "head": "\"엘칸, 해밀턴·르끌레르 중 한쪽 편 들었다\" 보도",
+   "summary": "해밀턴과 르끌레르의 경쟁이 페라리 내부 균열로 번져 엘칸 회장까지 한쪽을 선호한다는 보도가 나왔다. 공식 확인된 내용은 아니다.",
+   "kind": "rumor",
+   "people": [
+    "hamilton",
+    "leclerc"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T03:00+09:00",
+   "first_source": "F1 Oversteer",
+   "age_hours": 7.7,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1 Oversteer",
+     "title": "Ferrari chairman John Elkann has picked his favourite between Lewis Hamilton and Charles Leclerc",
+     "url": "https://www.f1oversteer.com/news/ferrari-chairman-john-elkann-has-picked-his-favourite-between-lewis-hamilton-and-charles-leclerc/",
+     "published": "2026-12-17T03:00+09:00"
+    }
+   ],
+   "titles": [
+    "엘칸 회장의 *편애*,\n해밀턴이냐 르끌레르냐",
+    "회장까지 편 갈랐나,\n페라리 *내부 균열*",
+    "두 드라이버 갈등,\n엘칸도 *편 골랐다*"
+   ]
+  },
+  {
+   "id": "o8",
+   "tag": "",
+   "label": "",
+   "head": "\"비노토·호너, 언론 우군 통해 바수르 흔들어\" 주장",
+   "summary": "비노토와 호너가 우호적인 언론을 통해 바수르의 몰락을 부추겼다는 주장이 나왔다. 바수르는 재임 내내 거센 언론 압박을 받았다.",
+   "kind": "rumor",
+   "people": [
+    "vasseur"
+   ],
+   "mentions": 1,
+   "first": "2026-12-17T02:00+09:00",
+   "first_source": "F1 Oversteer",
+   "age_hours": 8.7,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1 Oversteer",
+     "title": "Mattia Binotto and Christian Horner had media allies working towards Fred Vasseur’s downfall",
+     "url": "https://www.f1oversteer.com/news/mattia-binotto-and-christian-horner-had-media-allies-working-towards-fred-vasseurs-downfall/",
+     "published": "2026-12-17T02:00+09:00"
+    }
+   ],
+   "titles": [
+    "바수르 흔든 *언론*,\n뒤엔 비노토·호너?",
+    "비노토·호너의\n*언론전* 있었나",
+    "바수르를 겨눈\n*그림자 언론전*"
+   ]
+  },
+  {
+   "id": "o9",
+   "tag": "",
+   "label": "",
+   "head": "비냐, 호너 영입 막았다는 보도",
+   "summary": "팀 감독 대행을 맡은 비냐 CEO가 호너의 페라리행을 막았다는 보도가 나왔다. 페라리가 개인적 이익에 이용당하는 것을 달가워하지 않았다는 주장이다.",
+   "kind": "rumor",
+   "people": [],
+   "mentions": 1,
+   "first": "2026-12-16T23:00+09:00",
+   "first_source": "F1 Oversteer",
+   "age_hours": 11.7,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "F1 Oversteer",
+     "title": "Benedetto Vigna blocks Christian Horner as Ferrari ‘didn’t appreciate’ being used for personal gains",
+     "url": "https://www.f1oversteer.com/news/benedetto-vigna-blocks-christian-horner-as-ferrari-didnt-appreciate-being-used-for-personal-gains/",
+     "published": "2026-12-16T23:00+09:00"
+    }
+   ],
+   "titles": [
+    "페라리 CEO 비냐,\n*호너* 영입 막았나",
+    "호너 막은 비냐,\n이유는 *사적 이용*?",
+    "대행 맡은 비냐,\n*호너 카드* 거부"
+   ]
+  },
+  {
+   "id": "o10",
+   "tag": "",
+   "label": "",
+   "head": "페라리 열세, 파워유닛만의 문제 아니다 분석",
+   "summary": "해밀턴은 파워유닛만 좋았다면 페라리가 2026 챔피언이 될 수 있었다고 했지만, 페라리의 열세는 출력 부족만으로 설명되지 않는다는 분석이 나왔다. 섀시 등 다른 요소도 짚었다.",
+   "kind": "news",
+   "people": [
+    "hamilton"
+   ],
+   "mentions": 1,
+   "first": "2026-12-16T18:37+09:00",
+   "first_source": "Motorsport.com",
+   "age_hours": 16.1,
+   "score": 1.0,
+   "excluded": "",
+   "sources": [
+    {
+     "source": "Motorsport.com",
+     "title": "Why Ferrari's deficit in F1 is not just about power",
+     "url": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "published": "2026-12-16T18:37+09:00"
+    }
+   ],
+   "titles": [
+    "페라리의 열세,\n*엔진*만 문제일까",
+    "해밀턴 '엔진 탓'에\n*반론* 나온 이유",
+    "파워 부족 너머,\n페라리의 *진짜 약점*"
+   ]
+  }
+ ]
+}
